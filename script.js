@@ -38,6 +38,16 @@
     return "单选题";
   }
 
+  function optionsFor(q) {
+    if (q.type === "judge" && (!q.options || !q.options.length)) {
+      return [
+        { key: "A", text: "正确" },
+        { key: "B", text: "错误" },
+      ];
+    }
+    return q.options || [];
+  }
+
   function renderHome() {
     state = null;
     app.innerHTML = `<div class="topbar"><h1 class="title">心理咨询师四级题库</h1><p class="sub">选择试卷后进入逐题答题。练习模式即时看答案；考试模式交卷后评分和回顾错题。</p></div><section class="home-grid"></section>`;
@@ -120,7 +130,7 @@
         <button class="btn primary" id="submit">${state.index === state.exam.questions.length - 1 ? "交卷" : "交卷"}</button>
       </nav>`;
     const opts = app.querySelector(".options");
-    q.options.forEach(opt => {
+    optionsFor(q).forEach(opt => {
       const chosen = selected.includes(opt.key);
       const good = canReveal && q.answer.includes(opt.key);
       const bad = canReveal && chosen && !q.answer.includes(opt.key);

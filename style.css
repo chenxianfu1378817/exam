@@ -66,6 +66,7 @@ button { -webkit-tap-highlight-color: transparent; }
 .result-score { font-size: 40px; font-weight: 850; margin: 10px 0; color: var(--brand); }
 .review-list { display: grid; gap: 10px; }
 .review-item { padding: 12px; border: 1px solid var(--line); border-radius: 8px; background: #fff; line-height: 1.55; }
+.answer-correct { color: var(--ok); font-weight: 800; }
 .hidden { display: none !important; }
 @media (min-width: 640px) {
   .home-grid { grid-template-columns: 1fr 1fr; }

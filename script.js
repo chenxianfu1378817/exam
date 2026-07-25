@@ -48,6 +48,16 @@
     return q.options || [];
   }
 
+  function formatAnswer(q, letters) {
+    const selected = letters || [];
+    if (!selected.length) return "未答";
+    const options = optionsFor(q);
+    return selected.map(key => {
+      const opt = options.find(item => item.key === key);
+      return opt ? `${key}. ${opt.text}` : key;
+    }).join("；");
+  }
+
   function renderHome() {
     state = null;
     app.innerHTML = `<div class="topbar"><h1 class="title">心理咨询师四级题库</h1><p class="sub">选择试卷后进入逐题答题。练习模式即时看答案；考试模式交卷后评分和回顾错题。</p></div><section class="home-grid"></section>`;
@@ -114,7 +124,7 @@
           <div class="question-title">${q.number}. ${q.stem}</div>
           <div class="options"></div>
           <div class="feedback ${canReveal ? (answeredCorrect ? "ok" : "bad") : "hidden"}">
-            ${canReveal ? `${answeredCorrect ? "回答正确" : "回答错误"}。正确答案：${q.answer.join("")}${q.explanation ? "。解析：" + q.explanation : "。原文未提供解析。"}` : ""}
+            ${canReveal ? `${answeredCorrect ? "回答正确" : "回答错误"}。正确答案：${formatAnswer(q, q.answer)}${q.explanation ? "。解析：" + q.explanation : "。原文未提供解析。"}` : ""}
           </div>
           ${!q.answer.length ? '<div class="feedback">这道题在原 Word 文件中没有提供答案，网站只保存作答记录。</div>' : ""}
         </article>
@@ -209,7 +219,7 @@
       review.forEach(q => {
         const item = document.createElement("div");
         item.className = "review-item";
-        item.innerHTML = `<strong>${q.number}. ${q.stem}</strong><br>你的答案：${(state.answers[q.number] || []).join("") || "未答"}<br>正确答案：${q.answer.join("") || "原文件未提供"}${q.explanation ? "<br>解析：" + q.explanation : ""}`;
+        item.innerHTML = `<strong>${q.number}. ${q.stem}</strong><br>你的答案：${formatAnswer(q, state.answers[q.number] || [])}<br>正确答案：${q.answer.length ? formatAnswer(q, q.answer) : "原文件未提供"}${q.explanation ? "<br>解析：" + q.explanation : ""}`;
         list.appendChild(item);
       });
     }

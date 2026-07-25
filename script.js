@@ -6,6 +6,12 @@
 
   function save() {
     if (!state) return;
+    const hasAnswers = Object.keys(state.answers || {}).length > 0;
+    const hasProgress = hasAnswers || state.index > 0 || state.submitted;
+    if (!hasProgress) {
+      localStorage.removeItem(storeKey(state.exam.id, state.mode));
+      return;
+    }
     localStorage.setItem(storeKey(state.exam.id, state.mode), JSON.stringify({
       index: state.index,
       answers: state.answers,
@@ -18,6 +24,23 @@
   function load(exam, mode) {
     try { return JSON.parse(localStorage.getItem(storeKey(exam.id, mode)) || "null"); }
     catch { return null; }
+  }
+
+  function clearCurrentProgress() {
+    if (!state) return;
+    const modeName = state.mode === "practice" ? "练习模式" : "考试模式";
+    if (!confirm(`确定清除本卷${modeName}的历史答题吗？`)) return;
+    localStorage.removeItem(storeKey(state.exam.id, state.mode));
+    state = {
+      exam: state.exam,
+      mode: state.mode,
+      index: 0,
+      answers: {},
+      startAt: Date.now(),
+      submitted: false,
+      duration: 0,
+    };
+    renderQuiz();
   }
 
   function fmtTime(sec) {
@@ -138,6 +161,10 @@
           <p class="sub">当前第 ${state.index + 1} 题，已答 ${answered} 题。需要跳题时再展开题号。</p>
           <div class="sheet hidden" id="sheet"></div>
         </article>
+        <article class="panel">
+          <div class="row"><strong>本卷记录</strong><button class="btn warn" id="clearProgress">清除记录</button></div>
+          <p class="sub">只清除这套卷在当前模式下保存在本机的作答记录。</p>
+        </article>
       </section>
       <nav class="nav">
         <button class="btn" id="prev">上一题</button>
@@ -167,6 +194,7 @@
     app.querySelector("#prev").onclick = () => move(-1);
     app.querySelector("#next").onclick = () => move(1);
     app.querySelector("#submit").onclick = submit;
+    app.querySelector("#clearProgress").onclick = clearCurrentProgress;
     app.querySelector("#toggleSheet").onclick = (event) => {
       sheet.classList.toggle("hidden");
       event.currentTarget.textContent = sheet.classList.contains("hidden") ? "展开" : "收起";

@@ -98,9 +98,19 @@
     return `<div class="feedback">${escapeHtml(q.reviewNote)}${links}</div>`;
   }
 
+  function formatSourceNote(q, showDetails) {
+    if (!q.sourceChecked || !showDetails) return "";
+    if (!q.sourceOriginal && equalAnswer(q.answer, q.sourceAnswer)) {
+      return `<p class="sub">已与原卷正文、选项及参考答案表核对。${isPending(q) ? "原卷同样存在该内容疑点，仍需指定教材或命题方确认。" : ""}</p>`;
+    }
+    const original = q.sourceOriginal;
+    const sourceQuestion = original ? { ...q, options: original.options } : q;
+    return `<div class="feedback"><strong>原卷参考答案：</strong>${escapeHtml(formatAnswer(sourceQuestion, q.sourceAnswer))}<p class="sub">本站已标明修订内容；原卷参考答案与本站修订答案分别保留。</p>${original ? `<details><summary>查看原卷题干与选项</summary><div class="context">${escapeHtml(original.stem)}${original.options.map(opt => `<br>${escapeHtml(opt.key)}. ${escapeHtml(opt.text)}`).join("")}</div></details>` : ""}</div>`;
+  }
+
   function renderHome() {
     state = null;
-    app.innerHTML = `<div class="topbar"><h1 class="title">心理咨询师四级题库</h1><p class="sub">选择试卷后进入逐题答题。练习模式单选即看答案，多选确认后看答案；考试模式交卷后评分和回顾错题。</p></div><section class="home-grid"></section>`;
+    app.innerHTML = `<div class="topbar"><h1 class="title">心理咨询师四级题库</h1><p class="sub">选择试卷后进入逐题答题。练习模式单选即看答案，多选确认后看答案；考试模式交卷后评分和回顾错题。原卷已核对表示转录核对；带 * 的题内容仍存疑，暂不计分。</p></div><section class="home-grid"></section>`;
     const grid = app.querySelector(".home-grid");
     exams.forEach(exam => {
       const savedPractice = load(exam, "practice");
@@ -111,6 +121,7 @@
         <h2>${escapeHtml(exam.title)}</h2>
         <div class="meta">
           <span class="pill">${exam.questions.length} 题</span>
+          <span class="pill">${exam.sourceVerification ? `原卷已核对 ${exam.sourceVerification.questionCount} 题` : "原卷尚未提供"}</span>
           <span class="pill">${exam.questions.filter(isScorable).length} 题可评分</span>
           ${exam.questions.some(isPending) ? `<span class="pill">${exam.questions.filter(isPending).length} 题答案待核对</span>` : ""}
           ${savedPractice || savedExam ? '<span class="pill">有本机进度</span>' : ""}
@@ -175,14 +186,15 @@
       <section class="quiz-shell">
         <article class="panel">
           ${q.context ? `<div class="context">${escapeHtml(q.context)}</div>` : ""}
-          <div class="status">${pending ? "<span>待核对 · 暂不计分</span>" : ""}<span>${sectionLabel(q)}</span><span>${q.type === "multiple" ? ((q.section || "").includes("不定项") ? "可选一项或多项" : "可多选") : "选一项"}</span></div>
+          <div class="status">${q.sourceChecked ? `<span>${q.sourceOriginal ? "原卷已核对 · 本站修订题" : "原卷已核对"}</span>` : ""}${pending ? "<span>待核对 · 暂不计分</span>" : ""}<span>${sectionLabel(q)}</span><span>${q.type === "multiple" ? ((q.section || "").includes("不定项") ? "可选一项或多项" : "可多选") : "选一项"}</span></div>
           <div class="question-title">${q.number}. ${escapeHtml(q.stem)}</div>
           <div class="options"></div>
           ${isPractice && isMultiple && q.answer.length ? `<div class="actions"><button class="btn primary" id="confirmAnswer" ${selected.length ? "" : "disabled"}>确认答案</button><span class="sub">选完所有选项后，再确认答案；可再次点击取消勾选。</span></div>` : ""}
           <div class="feedback ${canReveal ? (pending ? "" : (answeredCorrect ? "ok" : "bad")) : "hidden"}">
-            ${canReveal ? (pending ? `原题库参考答案（待核对，不判对错）：${formatCorrectAnswer(q)}` : `${answeredCorrect ? "回答正确" : "回答错误"}。正确答案：${formatCorrectAnswer(q)}${q.explanation ? "。解析：" + escapeHtml(q.explanation) : "。原文未提供解析。"}`) : ""}
+            ${canReveal ? (pending ? `${q.sourceChecked ? "原卷参考答案" : "现存题库参考答案"}（内容待核对，不判对错）：${formatCorrectAnswer(q)}` : `${answeredCorrect ? "回答正确" : "回答错误"}。正确答案：${formatCorrectAnswer(q)}${q.explanation ? "。解析：" + escapeHtml(q.explanation) : "。原文未提供解析。"}`) : ""}
           </div>
           ${formatReviewNote(q, canReveal)}
+          ${formatSourceNote(q, canReveal)}
           ${!q.answer.length ? '<div class="feedback">这道题在原 Word 文件中没有提供答案，网站只保存作答记录。</div>' : ""}
         </article>
         <article class="panel">
@@ -300,7 +312,7 @@
       review.forEach(q => {
         const item = document.createElement("div");
         item.className = "review-item";
-        item.innerHTML = `<strong>${q.number}. ${escapeHtml(q.stem)}</strong><br>你的答案：${escapeHtml(formatAnswer(q, state.answers[q.number] || []))}<br>正确答案：${formatCorrectAnswer(q)}${q.explanation ? "<br>解析：" + escapeHtml(q.explanation) : ""}${formatReviewNote(q, true)}`;
+        item.innerHTML = `<strong>${q.number}. ${escapeHtml(q.stem)}</strong><br>你的答案：${escapeHtml(formatAnswer(q, state.answers[q.number] || []))}<br>正确答案：${formatCorrectAnswer(q)}${q.explanation ? "<br>解析：" + escapeHtml(q.explanation) : ""}${formatReviewNote(q, true)}${formatSourceNote(q, true)}`;
         list.appendChild(item);
       });
     }

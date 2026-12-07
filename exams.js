@@ -8458,7 +8458,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 2,
@@ -8487,7 +8491,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 3,
@@ -8516,7 +8524,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 4,
@@ -8545,7 +8557,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 5,
@@ -8574,7 +8590,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 6,
@@ -8603,7 +8623,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 7,
@@ -8632,7 +8656,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 8,
@@ -8661,7 +8689,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 9,
@@ -8690,7 +8722,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 10,
@@ -8719,7 +8755,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 11,
@@ -8748,7 +8788,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 12,
@@ -8777,7 +8821,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 13,
@@ -8806,7 +8854,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 14,
@@ -8835,7 +8887,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 15,
@@ -8864,7 +8920,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 16,
@@ -8893,7 +8953,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 17,
@@ -8922,7 +8986,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 18,
@@ -8951,7 +9019,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 19,
@@ -8980,7 +9052,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 20,
@@ -9009,7 +9085,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 21,
@@ -9038,7 +9118,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 22,
@@ -9067,7 +9151,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 23,
@@ -9096,7 +9184,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 24,
@@ -9125,7 +9217,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 25,
@@ -9154,7 +9250,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 26,
@@ -9183,7 +9283,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 27,
@@ -9212,7 +9316,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 28,
@@ -9241,7 +9349,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 29,
@@ -9270,7 +9382,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 30,
@@ -9299,7 +9415,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 31,
@@ -9328,7 +9448,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 32,
@@ -9357,7 +9481,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 33,
@@ -9386,7 +9514,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 34,
@@ -9415,7 +9547,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 35,
@@ -9444,7 +9580,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 36,
@@ -9473,7 +9613,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 37,
@@ -9502,7 +9646,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 38,
@@ -9531,7 +9679,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 39,
@@ -9560,7 +9712,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 40,
@@ -9589,7 +9745,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 41,
@@ -9618,7 +9778,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 42,
@@ -9647,7 +9811,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 43,
@@ -9676,7 +9844,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 44,
@@ -9705,7 +9877,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 45,
@@ -9734,7 +9910,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 46,
@@ -9763,7 +9943,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 47,
@@ -9792,7 +9976,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 48,
@@ -9826,6 +10014,10 @@ window.EXAMS = [
         "reviewNote": "待核对，暂不判对错、不计分。运动建议未说明年龄、强度、目的及指南版本，不能把每周3次、每次20分钟当作通用的充分推荐量，需核对指定教材。",
         "reviewSources": [
           "https://iris.who.int/bitstream/handle/10665/336656/9789240015128-eng.pdf"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
         ]
       },
       {
@@ -9855,7 +10047,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 50,
@@ -9884,7 +10080,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 51,
@@ -9913,7 +10113,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 52,
@@ -9942,7 +10146,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 53,
@@ -9971,7 +10179,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 54,
@@ -10000,7 +10212,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 55,
@@ -10029,7 +10245,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 56,
@@ -10058,7 +10278,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 57,
@@ -10087,7 +10311,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 58,
@@ -10116,7 +10344,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 59,
@@ -10148,7 +10380,11 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。外控与情绪导向、回避应对可能相关；题目未限定所采用的理论分类或研究，B与C的唯一性不足，需核对教材。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 60,
@@ -10177,7 +10413,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 61,
@@ -10206,7 +10446,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 62,
@@ -10235,7 +10479,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 63,
@@ -10264,7 +10512,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 64,
@@ -10293,7 +10545,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 65,
@@ -10322,7 +10578,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 66,
@@ -10351,7 +10611,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 67,
@@ -10380,7 +10644,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 68,
@@ -10409,7 +10677,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 69,
@@ -10438,7 +10710,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 70,
@@ -10467,7 +10743,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 71,
@@ -10496,7 +10776,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 72,
@@ -10525,7 +10809,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 73,
@@ -10554,7 +10842,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 74,
@@ -10583,7 +10875,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 75,
@@ -10612,7 +10908,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 76,
@@ -10641,7 +10941,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 77,
@@ -10670,7 +10974,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 78,
@@ -10699,7 +11007,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 79,
@@ -10728,7 +11040,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 80,
@@ -10757,7 +11073,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 81,
@@ -10786,7 +11106,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 82,
@@ -10821,6 +11145,10 @@ window.EXAMS = [
         "reviewSources": [
           "https://rsc.glut.edu.cn/__local/2/82/AE/35A743B82567501C4AC2BC6E806_91AF2534_F6581.pdf?e=.pdf",
           "https://www.sss.tsinghua.edu.cn/info/1074/2005.htm"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
         ]
       },
       {
@@ -10850,7 +11178,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 84,
@@ -10879,7 +11211,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 85,
@@ -10911,7 +11247,11 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。危机初步处理的第二步取决于具体模型；六步法与“先建立信任”的教学流程排序不同，需注明所用模型。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 86,
@@ -10940,7 +11280,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 87,
@@ -10969,7 +11313,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 88,
@@ -10998,7 +11346,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 89,
@@ -11027,7 +11379,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 90,
@@ -11056,7 +11412,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 91,
@@ -11085,7 +11445,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 92,
@@ -11117,7 +11481,11 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。C声称观察法可避免咨询师个人偏见，表述过强；A、B、D都是局限，本单选题缺少明确无误的优势选项。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 93,
@@ -11146,7 +11514,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 94,
@@ -11175,7 +11547,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 95,
@@ -11204,7 +11580,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 96,
@@ -11233,7 +11613,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 97,
@@ -11262,7 +11646,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 98,
@@ -11291,7 +11679,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 99,
@@ -11320,7 +11712,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 100,
@@ -11349,7 +11745,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 101,
@@ -11378,7 +11778,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 102,
@@ -11407,7 +11811,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 103,
@@ -11436,7 +11844,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 104,
@@ -11465,7 +11877,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 105,
@@ -11494,7 +11910,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 106,
@@ -11523,7 +11943,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 107,
@@ -11552,7 +11976,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 108,
@@ -11581,7 +12009,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 109,
@@ -11610,7 +12042,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 110,
@@ -11639,7 +12075,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 111,
@@ -11668,7 +12108,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 112,
@@ -11697,7 +12141,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 113,
@@ -11726,7 +12174,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 114,
@@ -11755,7 +12207,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 115,
@@ -11784,7 +12240,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 116,
@@ -11813,7 +12273,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 117,
@@ -11842,7 +12306,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 118,
@@ -11871,7 +12339,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 119,
@@ -11900,7 +12372,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 120,
@@ -11929,7 +12405,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 121,
@@ -11958,7 +12438,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 122,
@@ -11987,7 +12471,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 123,
@@ -12016,7 +12504,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 124,
@@ -12045,7 +12537,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 125,
@@ -12074,7 +12570,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 126,
@@ -12103,7 +12603,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 127,
@@ -12132,7 +12636,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 128,
@@ -12161,7 +12669,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 129,
@@ -12190,7 +12702,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 130,
@@ -12219,7 +12735,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 131,
@@ -12248,7 +12768,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 132,
@@ -12277,7 +12801,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 133,
@@ -12311,6 +12839,10 @@ window.EXAMS = [
         "reviewNote": "适用条件提示。涉及自伤或自杀时应评估危险程度；保密例外不等于无条件披露全部资料，应结合严重危险、适用规定和最小必要原则。",
         "reviewSources": [
           "https://journal.psych.ac.cn/xlxb/article/2018/0439-755X/0439-755X-50-11-1314.shtml"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
         ]
       },
       {
@@ -12340,7 +12872,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 135,
@@ -12369,7 +12905,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 136,
@@ -12398,7 +12938,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 137,
@@ -12427,7 +12971,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 138,
@@ -12456,7 +13004,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 139,
@@ -12485,7 +13037,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 140,
@@ -12514,7 +13070,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 141,
@@ -12546,7 +13106,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 142,
@@ -12581,6 +13148,11 @@ window.EXAMS = [
         "reviewNote": "待核对，暂不判对错、不计分。结构式、半结构式和非结构式均用于访谈；当前只选AB却排除半结构式C，需确认教材是否采用特定二分法。",
         "reviewSources": [
           "https://iris.who.int/bitstream/handle/10665/43631/9789241547154_eng.pdf"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
         ]
       },
       {
@@ -12612,7 +13184,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 144,
@@ -12643,7 +13221,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 145,
@@ -12675,7 +13259,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 146,
@@ -12707,7 +13298,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 147,
@@ -12739,7 +13337,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 148,
@@ -12769,7 +13374,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ]
       },
       {
         "number": 149,
@@ -12801,7 +13411,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 150,
@@ -12832,7 +13449,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 151,
@@ -12863,7 +13486,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 152,
@@ -12894,7 +13523,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 153,
@@ -12926,7 +13561,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 154,
@@ -12958,7 +13600,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 155,
@@ -12989,7 +13638,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 156,
@@ -13021,7 +13676,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 157,
@@ -13053,7 +13715,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 158,
@@ -13084,7 +13753,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 159,
@@ -13116,7 +13791,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 160,
@@ -13148,7 +13830,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 161,
@@ -13180,7 +13869,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 162,
@@ -13210,7 +13906,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ]
       },
       {
         "number": 163,
@@ -13240,7 +13941,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ]
       },
       {
         "number": 164,
@@ -13271,7 +13977,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 165,
@@ -13302,7 +14014,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 166,
@@ -13332,7 +14050,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ]
       },
       {
         "number": 167,
@@ -13364,7 +14087,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 168,
@@ -13394,7 +14124,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ]
       },
       {
         "number": 169,
@@ -13425,7 +14160,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 170,
@@ -13457,7 +14198,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 171,
@@ -13488,7 +14236,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 172,
@@ -13520,7 +14274,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 173,
@@ -13550,7 +14311,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ]
       },
       {
         "number": 174,
@@ -13581,7 +14347,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 175,
@@ -13613,7 +14385,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 176,
@@ -13645,7 +14424,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 177,
@@ -13676,7 +14462,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 178,
@@ -13708,7 +14500,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 179,
@@ -13740,7 +14539,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 180,
@@ -13771,7 +14577,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 181,
@@ -13802,7 +14614,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
+        ]
       },
       {
         "number": 182,
@@ -13833,7 +14651,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
+        ]
       },
       {
         "number": 183,
@@ -13864,7 +14688,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
+        ]
       },
       {
         "number": 184,
@@ -13895,7 +14725,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 185,
@@ -13926,7 +14762,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 186,
@@ -13956,7 +14798,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ]
       },
       {
         "number": 187,
@@ -13987,7 +14834,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 188,
@@ -14019,7 +14872,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 189,
@@ -14054,6 +14914,11 @@ window.EXAMS = [
         "reviewNote": "待核对，暂不判对错、不计分。题干问幼儿期“可能”的问题，发育迟缓并不限于婴儿期，排除C缺少依据；年龄分类与诊断分类混用。",
         "reviewSources": [
           "https://www.asha.org/policy/TR2007-00307/"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
         ]
       },
       {
@@ -14084,7 +14949,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ]
       },
       {
         "number": 191,
@@ -14115,7 +14985,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
+        ]
       },
       {
         "number": 192,
@@ -14147,7 +15023,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 193,
@@ -14179,7 +15062,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 194,
@@ -14210,7 +15100,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 195,
@@ -14242,7 +15138,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 196,
@@ -14273,7 +15176,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 197,
@@ -14309,6 +15218,12 @@ window.EXAMS = [
         "reviewNote": "适用条件提示。涉及自伤或自杀时应评估危险程度；保密例外不等于无条件披露全部资料，应结合严重危险、适用规定和最小必要原则。",
         "reviewSources": [
           "https://journal.psych.ac.cn/xlxb/article/2018/0439-755X/0439-755X-50-11-1314.shtml"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
         ]
       },
       {
@@ -14341,7 +15256,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 199,
@@ -14373,7 +15295,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 200,
@@ -14404,7 +15333,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 201,
@@ -14434,7 +15369,12 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C",
+          "D"
+        ]
       },
       {
         "number": 202,
@@ -14466,7 +15406,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 203,
@@ -14496,7 +15443,12 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "C"
+        ]
       },
       {
         "number": 204,
@@ -14525,7 +15477,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 205,
@@ -14556,7 +15512,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 206,
@@ -14585,7 +15547,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 207,
@@ -14619,6 +15585,10 @@ window.EXAMS = [
         "reviewNote": "待核对，暂不判对错、不计分。案例有持续低落、睡眠食欲变化及功能受损，仅凭现有信息不能排除抑郁障碍；只以B作唯一参考答案依据不足。",
         "reviewSources": [
           "https://www.who.int/news-room/fact-sheets/detail/Depression"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
         ]
       },
       {
@@ -14651,7 +15621,11 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。案例未交代当前会谈目的或过程，咨询性、评估性会谈的唯一分类依据不足。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 209,
@@ -14687,6 +15661,12 @@ window.EXAMS = [
         "reviewNote": "待核对，暂不判对错、不计分。案例存在需进一步评估的情绪及功能损害；题目问“可以开展”，却排除必要时的精神科转诊D，适用条件不足。",
         "reviewSources": [
           "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992810.html"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
         ]
       },
       {
@@ -14716,11 +15696,22 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       }
     ],
     "hasAnswers": true,
-    "answerCount": 210
+    "answerCount": 210,
+    "sourceVerification": {
+      "date": "2026-12-08",
+      "questionCount": 210,
+      "answerCount": 210,
+      "scope": "正文、选项、案例和原卷答案表逐题核对；不等于知识正确性认证",
+      "sha256": "cbf1d70d009ab02d02d36bd1b39863fdaac8412bbed2ca5c01971a1b6f3cdd98"
+    }
   },
   {
     "id": "counseling-2",
@@ -14754,7 +15745,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 2,
@@ -14783,7 +15778,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 3,
@@ -14812,7 +15811,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 4,
@@ -14841,7 +15844,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 5,
@@ -14870,7 +15877,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 6,
@@ -14899,7 +15910,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 7,
@@ -14928,7 +15943,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 8,
@@ -14957,7 +15976,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 9,
@@ -14986,7 +16009,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 10,
@@ -15015,7 +16042,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 11,
@@ -15044,7 +16075,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 12,
@@ -15073,7 +16108,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 13,
@@ -15102,7 +16141,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 14,
@@ -15131,7 +16174,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 15,
@@ -15160,7 +16207,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 16,
@@ -15189,7 +16240,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 17,
@@ -15218,7 +16273,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 18,
@@ -15247,7 +16306,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 19,
@@ -15276,7 +16339,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 20,
@@ -15305,7 +16372,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 21,
@@ -15334,7 +16405,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 22,
@@ -15363,7 +16438,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 23,
@@ -15392,7 +16471,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 24,
@@ -15421,7 +16504,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 25,
@@ -15450,7 +16537,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 26,
@@ -15479,7 +16570,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 27,
@@ -15508,7 +16603,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 28,
@@ -15537,7 +16636,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 29,
@@ -15566,7 +16669,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 30,
@@ -15595,7 +16702,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 31,
@@ -15624,7 +16735,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 32,
@@ -15653,7 +16768,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 33,
@@ -15682,7 +16801,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 34,
@@ -15711,7 +16834,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 35,
@@ -15740,7 +16867,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 36,
@@ -15769,7 +16900,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 37,
@@ -15798,7 +16933,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 38,
@@ -15827,7 +16966,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 39,
@@ -15856,7 +16999,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 40,
@@ -15885,7 +17032,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 41,
@@ -15914,7 +17065,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 42,
@@ -15948,6 +17103,10 @@ window.EXAMS = [
         "reviewNote": "待核对，暂不判对错、不计分。表达性艺术可使用写作；“写作日记”是否属于治疗取决于实施方式，不能仅按媒介把B排除，当前题目唯一性不足。",
         "reviewSources": [
           "https://www.ieata.org/wp-content/uploads/2024/04/Updated-Logo-IEATA-Glossary-of-Common-Terms.pdf"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
         ]
       },
       {
@@ -15977,7 +17136,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 44,
@@ -16006,7 +17169,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 45,
@@ -16035,7 +17202,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 46,
@@ -16064,7 +17235,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 47,
@@ -16093,7 +17268,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 48,
@@ -16122,7 +17301,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 49,
@@ -16151,7 +17334,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 50,
@@ -16180,7 +17367,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 51,
@@ -16209,7 +17400,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 52,
@@ -16238,7 +17433,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 53,
@@ -16267,7 +17466,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 54,
@@ -16296,7 +17499,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 55,
@@ -16325,7 +17532,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 56,
@@ -16357,7 +17568,11 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。外控与情绪导向、回避应对可能相关；题目未限定所采用的理论分类或研究，B与C的唯一性不足，需核对教材。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 57,
@@ -16386,7 +17601,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 58,
@@ -16415,7 +17634,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 59,
@@ -16444,7 +17667,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 60,
@@ -16473,7 +17700,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 61,
@@ -16502,7 +17733,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 62,
@@ -16531,7 +17766,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 63,
@@ -16560,7 +17799,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 64,
@@ -16589,7 +17832,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 65,
@@ -16618,7 +17865,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 66,
@@ -16647,7 +17898,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 67,
@@ -16676,7 +17931,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 68,
@@ -16705,7 +17964,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 69,
@@ -16734,7 +17997,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 70,
@@ -16763,7 +18030,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 71,
@@ -16792,7 +18063,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 72,
@@ -16824,7 +18099,11 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。“危机发生”与“引发危机的外部事件”在选项中概念重叠；危机事件本是危机的构成要素之一，需核对卡奈尔原定义及选项。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 73,
@@ -16853,7 +18132,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 74,
@@ -16882,7 +18165,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 75,
@@ -16911,7 +18198,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 76,
@@ -16940,7 +18231,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 77,
@@ -16969,7 +18264,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 78,
@@ -16998,7 +18297,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 79,
@@ -17027,7 +18330,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 80,
@@ -17056,7 +18363,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 81,
@@ -17085,7 +18396,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 82,
@@ -17114,7 +18429,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 83,
@@ -17143,7 +18462,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 84,
@@ -17172,7 +18495,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 85,
@@ -17201,7 +18528,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 86,
@@ -17230,7 +18561,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 87,
@@ -17259,7 +18594,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 88,
@@ -17288,7 +18627,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 89,
@@ -17317,7 +18660,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 90,
@@ -17346,7 +18693,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 91,
@@ -17375,7 +18726,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 92,
@@ -17404,7 +18759,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 93,
@@ -17433,7 +18792,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 94,
@@ -17462,7 +18825,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 95,
@@ -17491,7 +18858,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 96,
@@ -17520,7 +18891,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 97,
@@ -17549,7 +18924,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 98,
@@ -17578,7 +18957,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 99,
@@ -17607,7 +18990,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 100,
@@ -17636,7 +19023,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 101,
@@ -17665,7 +19056,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 102,
@@ -17694,7 +19089,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 103,
@@ -17723,7 +19122,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 104,
@@ -17752,7 +19155,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 105,
@@ -17781,7 +19188,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 106,
@@ -17810,7 +19221,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 107,
@@ -17839,7 +19254,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 108,
@@ -17868,7 +19287,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 109,
@@ -17897,7 +19320,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 110,
@@ -17926,7 +19353,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 111,
@@ -17955,7 +19386,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 112,
@@ -17984,7 +19419,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 113,
@@ -18013,7 +19452,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 114,
@@ -18042,7 +19485,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 115,
@@ -18071,7 +19518,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 116,
@@ -18100,7 +19551,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 117,
@@ -18129,7 +19584,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 118,
@@ -18158,7 +19617,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 119,
@@ -18192,6 +19655,10 @@ window.EXAMS = [
         "reviewNote": "适用条件提示。月经初潮是青春期及生殖功能发育的重要标志；关于是否纳入广义第二性征，不同教学表述有差别，保留原答案B。",
         "reviewSources": [
           "https://www.cma.org.cn/art/2022/7/30/art_4584_46755.html"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
         ]
       },
       {
@@ -18221,7 +19688,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 121,
@@ -18250,7 +19721,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 122,
@@ -18279,7 +19754,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 123,
@@ -18308,7 +19787,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 124,
@@ -18337,7 +19820,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 125,
@@ -18366,7 +19853,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 126,
@@ -18395,7 +19886,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 127,
@@ -18424,7 +19919,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 128,
@@ -18453,7 +19952,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 129,
@@ -18482,7 +19985,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 130,
@@ -18511,7 +20018,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 131,
@@ -18540,7 +20051,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 132,
@@ -18569,7 +20084,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 133,
@@ -18598,7 +20117,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 134,
@@ -18627,7 +20150,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 135,
@@ -18656,7 +20183,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 136,
@@ -18685,7 +20216,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 137,
@@ -18714,7 +20249,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 138,
@@ -18743,7 +20282,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 139,
@@ -18772,7 +20315,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 140,
@@ -18801,7 +20348,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 141,
@@ -18836,6 +20387,11 @@ window.EXAMS = [
         "reviewNote": "待核对，暂不判对错、不计分。结构式、半结构式和非结构式均用于访谈；当前只选AB却排除半结构式C，需确认教材是否采用特定二分法。",
         "reviewSources": [
           "https://iris.who.int/bitstream/handle/10665/43631/9789241547154_eng.pdf"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
         ]
       },
       {
@@ -18868,7 +20424,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 143,
@@ -18899,7 +20462,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 144,
@@ -18930,7 +20499,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 145,
@@ -18962,7 +20537,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 146,
@@ -18993,7 +20575,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 147,
@@ -19025,7 +20613,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 148,
@@ -19056,7 +20651,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 149,
@@ -19092,6 +20693,12 @@ window.EXAMS = [
         "reviewNote": "待核对，暂不判对错、不计分。经事先约定并获同意的结束后回访可以是恰当安排；排除D需要额外条件，题干未作说明。",
         "reviewSources": [
           "https://journal.psych.ac.cn/xlxb/article/2018/0439-755X/0439-755X-50-11-1314.shtml"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
         ]
       },
       {
@@ -19123,7 +20730,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 151,
@@ -19153,7 +20766,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ]
       },
       {
         "number": 152,
@@ -19184,7 +20802,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 153,
@@ -19216,7 +20840,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 154,
@@ -19250,7 +20881,13 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。鼓励、内容反映、情感反映通常归入倾听/参与性技术，“表达技术”一词可能采用了不同分类，需核对指定教材。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 155,
@@ -19285,7 +20922,38 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "corrected",
         "reviewNote": "已修订。选项B“理解被理解”更正为“感到被理解”，保留原答案。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "sourceOriginal": {
+          "stem": "内容反映的作用包括（ ）。",
+          "options": [
+            {
+              "key": "A",
+              "text": "帮助厘清思路"
+            },
+            {
+              "key": "B",
+              "text": "促使来访者理解被理解"
+            },
+            {
+              "key": "C",
+              "text": "聚焦问题"
+            },
+            {
+              "key": "D",
+              "text": "深入探讨话题"
+            }
+          ],
+          "differences": [
+            "option_B"
+          ]
+        }
       },
       {
         "number": 156,
@@ -19317,7 +20985,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 157,
@@ -19347,7 +21022,12 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B",
+          "C"
+        ]
       },
       {
         "number": 158,
@@ -19378,7 +21058,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
+        ]
       },
       {
         "number": 159,
@@ -19408,7 +21094,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ]
       },
       {
         "number": 160,
@@ -19440,7 +21131,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 161,
@@ -19472,7 +21170,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 162,
@@ -19504,7 +21209,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 163,
@@ -19535,7 +21247,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 164,
@@ -19567,7 +21285,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 165,
@@ -19599,7 +21324,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 166,
@@ -19630,7 +21362,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 167,
@@ -19662,7 +21400,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 168,
@@ -19693,7 +21438,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 169,
@@ -19724,7 +21475,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
+        ]
       },
       {
         "number": 170,
@@ -19756,7 +21513,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 171,
@@ -19787,7 +21551,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 172,
@@ -19819,7 +21589,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 173,
@@ -19850,7 +21627,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 174,
@@ -19881,7 +21664,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 175,
@@ -19912,7 +21701,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
+        ]
       },
       {
         "number": 176,
@@ -19944,7 +21739,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 177,
@@ -19978,7 +21780,13 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "conditional_note",
         "reviewNote": "适用条件提示。引导感受与经历通常优先开放式提问；评估具体危险时也可能需要直接、封闭式问题，不能把“不宜”理解为一律禁用。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 178,
@@ -20009,7 +21817,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 179,
@@ -20040,7 +21854,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 180,
@@ -20072,7 +21892,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 181,
@@ -20104,7 +21931,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 182,
@@ -20136,7 +21970,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 183,
@@ -20168,7 +22009,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 184,
@@ -20198,7 +22046,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ]
       },
       {
         "number": 185,
@@ -20230,7 +22083,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 186,
@@ -20261,7 +22121,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 187,
@@ -20291,7 +22157,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ]
       },
       {
         "number": 188,
@@ -20323,7 +22194,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 189,
@@ -20354,7 +22232,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
+        ]
       },
       {
         "number": 190,
@@ -20386,7 +22270,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 191,
@@ -20418,7 +22309,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 192,
@@ -20450,7 +22348,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 193,
@@ -20481,7 +22386,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 194,
@@ -20512,7 +22423,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 195,
@@ -20547,6 +22464,11 @@ window.EXAMS = [
         "reviewNote": "待核对，暂不判对错、不计分。伦理决策中识别机构利益与优先追求机构利益不是一回事；“需考虑”过宽，不能仅凭机构利益字样排除C，需核对题意。",
         "reviewSources": [
           "https://journal.psych.ac.cn/xlxb/article/2018/0439-755X/0439-755X-50-11-1314.shtml"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
         ]
       },
       {
@@ -20578,7 +22500,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 197,
@@ -20609,7 +22537,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 198,
@@ -20639,7 +22573,12 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C",
+          "D"
+        ]
       },
       {
         "number": 199,
@@ -20670,7 +22609,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
+        ]
       },
       {
         "number": 200,
@@ -20702,7 +22647,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 201,
@@ -20735,9 +22687,15 @@ window.EXAMS = [
         "type": "multiple",
         "explanation": "",
         "reviewStatus": "pending",
-        "reviewNote": "待核对，暂不判对错、不计分。案例反复担心得病并反复洗手，提示需评估强迫观念C；当前答案ABD直接排除C不够稳妥，需核对原案例及答案表。",
+        "reviewNote": "待核对，暂不判对错、不计分。案例反复担心得病并反复洗手，提示需评估强迫观念C；当前答案ABD直接排除C不够稳妥，原卷案例及答案表同样如此，仍需命题方或指定教材确认。",
         "reviewSources": [
           "https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/symptoms/"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
         ]
       },
       {
@@ -20769,7 +22727,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 203,
@@ -20798,7 +22762,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 204,
@@ -20831,7 +22799,12 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。题干限定“情绪症状”，选项却混入头痛及含义不明的“强迫”；病例又明确存在强迫洗手，现有AD无法清晰对应题意。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "D"
+        ]
       },
       {
         "number": 205,
@@ -20860,7 +22833,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 206,
@@ -20889,7 +22866,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 207,
@@ -20918,7 +22899,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 208,
@@ -20947,7 +22932,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 209,
@@ -20978,7 +22967,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
+        ]
       },
       {
         "number": 210,
@@ -21014,11 +23009,23 @@ window.EXAMS = [
         "reviewSources": [
           "https://journal.psych.ac.cn/xlxb/article/2018/0439-755X/0439-755X-50-11-1314.shtml",
           "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992810.html"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "D"
         ]
       }
     ],
     "hasAnswers": true,
-    "answerCount": 210
+    "answerCount": 210,
+    "sourceVerification": {
+      "date": "2026-12-08",
+      "questionCount": 210,
+      "answerCount": 210,
+      "scope": "正文、选项、案例和原卷答案表逐题核对；不等于知识正确性认证",
+      "sha256": "e9f522c19b661d8b11bf37bb2ef58004a933d15c81deb44e6decb1e16dab4f1b"
+    }
   },
   {
     "id": "psychology-1",
@@ -21052,7 +23059,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 2,
@@ -21081,7 +23092,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 3,
@@ -21110,7 +23125,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 4,
@@ -21139,7 +23158,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 5,
@@ -21168,7 +23191,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 6,
@@ -21197,7 +23224,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 7,
@@ -21226,7 +23257,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 8,
@@ -21255,7 +23290,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 9,
@@ -21284,7 +23323,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 10,
@@ -21313,7 +23356,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 11,
@@ -21342,7 +23389,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 12,
@@ -21371,7 +23422,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 13,
@@ -21400,7 +23455,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 14,
@@ -21429,7 +23488,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 15,
@@ -21458,7 +23521,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 16,
@@ -21487,7 +23554,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 17,
@@ -21516,7 +23587,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 18,
@@ -21545,7 +23620,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 19,
@@ -21574,7 +23653,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 20,
@@ -21603,7 +23686,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 21,
@@ -21632,7 +23719,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 22,
@@ -21661,7 +23752,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 23,
@@ -21690,7 +23785,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 24,
@@ -21719,7 +23818,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 25,
@@ -21751,7 +23854,35 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "corrected",
         "reviewNote": "已修订。选项A“保存能力”更正为“保存能量”。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceOriginal": {
+          "stem": "睡眠的基本功能是（ ）。",
+          "options": [
+            {
+              "key": "A",
+              "text": "保存能力和恢复机能"
+            },
+            {
+              "key": "B",
+              "text": "促进生长"
+            },
+            {
+              "key": "C",
+              "text": "巩固记忆"
+            },
+            {
+              "key": "D",
+              "text": "消耗能量"
+            }
+          ],
+          "differences": [
+            "option_A"
+          ]
+        }
       },
       {
         "number": 26,
@@ -21780,7 +23911,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 27,
@@ -21809,7 +23944,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 28,
@@ -21838,7 +23977,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 29,
@@ -21867,7 +24010,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 30,
@@ -21896,7 +24043,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 31,
@@ -21925,7 +24076,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 32,
@@ -21954,7 +24109,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 33,
@@ -21983,7 +24142,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 34,
@@ -22012,7 +24175,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 35,
@@ -22041,7 +24208,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 36,
@@ -22070,7 +24241,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 37,
@@ -22099,7 +24274,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 38,
@@ -22128,7 +24307,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 39,
@@ -22157,7 +24340,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 40,
@@ -22186,7 +24373,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 41,
@@ -22215,7 +24406,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 42,
@@ -22244,7 +24439,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 43,
@@ -22273,7 +24472,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 44,
@@ -22302,7 +24505,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 45,
@@ -22331,7 +24538,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 46,
@@ -22365,6 +24576,10 @@ window.EXAMS = [
         "reviewNote": "待核对，暂不判对错、不计分。亲社会行为不必由纯粹利他动机驱动，原题将亲社会行为与利他行为混同；现有选项难给出通用唯一答案。",
         "reviewSources": [
           "https://www.apa.org/ed/precollege/topss/lessons/social-psychology.pdf"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
         ]
       },
       {
@@ -22394,7 +24609,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 48,
@@ -22423,7 +24642,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 49,
@@ -22452,7 +24675,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 50,
@@ -22481,7 +24708,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 51,
@@ -22510,7 +24741,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 52,
@@ -22539,7 +24774,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 53,
@@ -22568,7 +24807,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 54,
@@ -22597,7 +24840,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 55,
@@ -22626,7 +24873,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 56,
@@ -22655,7 +24906,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 57,
@@ -22684,7 +24939,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 58,
@@ -22713,7 +24972,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 59,
@@ -22742,7 +25005,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 60,
@@ -22771,7 +25038,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 61,
@@ -22803,7 +25074,11 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。观看动画属于符号/象征性示范；“替代观察学习”与替代强化的术语可能混用，需要指定教材定义。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 62,
@@ -22832,7 +25107,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 63,
@@ -22864,7 +25143,11 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。遗传率是特定样本、环境与测量下的估计量；题目没有交代60%的研究来源，不能作为固定常数确认。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 64,
@@ -22893,7 +25176,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 65,
@@ -22922,7 +25209,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 66,
@@ -22951,7 +25242,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 67,
@@ -22980,7 +25275,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 68,
@@ -23009,7 +25308,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 69,
@@ -23038,7 +25341,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 70,
@@ -23067,7 +25374,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 71,
@@ -23096,7 +25407,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 72,
@@ -23125,7 +25440,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 73,
@@ -23154,7 +25473,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 74,
@@ -23183,7 +25506,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 75,
@@ -23212,7 +25539,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 76,
@@ -23241,7 +25572,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 77,
@@ -23270,7 +25605,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 78,
@@ -23299,7 +25638,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 79,
@@ -23333,6 +25676,10 @@ window.EXAMS = [
         "reviewNote": "待核对，暂不判对错、不计分。通常描述三种主要气质类型，也有教材把未归入三型的混合/中间型另计；未说明是否计入中间型，B三种与C四种存在口径歧义。",
         "reviewSources": [
           "https://psychiatryonline.org/doi/10.1176/appi.books.9781615377350.lg01"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
         ]
       },
       {
@@ -23362,7 +25709,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 81,
@@ -23391,7 +25742,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 82,
@@ -23420,7 +25775,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 83,
@@ -23449,7 +25808,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 84,
@@ -23478,7 +25841,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 85,
@@ -23507,7 +25874,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 86,
@@ -23536,7 +25907,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 87,
@@ -23565,7 +25940,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 88,
@@ -23594,7 +25973,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 89,
@@ -23623,7 +26006,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 90,
@@ -23652,7 +26039,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 91,
@@ -23681,7 +26072,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 92,
@@ -23710,7 +26105,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 93,
@@ -23739,7 +26138,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 94,
@@ -23768,7 +26171,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 95,
@@ -23800,7 +26207,11 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。双相I型对躁狂/混合发作的要求随诊断系统与版本表述不同，需注明采用的标准，不能混用旧混合发作与DSM-5混合特征。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 96,
@@ -23829,7 +26240,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 97,
@@ -23858,7 +26273,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 98,
@@ -23887,7 +26306,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 99,
@@ -23916,7 +26339,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 100,
@@ -23945,7 +26372,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 101,
@@ -23979,6 +26410,10 @@ window.EXAMS = [
         "reviewNote": "待核对，暂不判对错、不计分。“人格障碍必须年满18岁”并非所有诊断系统和所有人格障碍的通用规则；反社会型有明确年龄限制，未成年人其他人格障碍可有特定条件。",
         "reviewSources": [
           "https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/overview-of-personality-disorders"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
         ]
       },
       {
@@ -24008,7 +26443,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 103,
@@ -24040,7 +26479,11 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。人本主义/以人为中心可用于心理治疗，“非治疗性”容易误解，需确认原题是否意指非指令性或非医学取向。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 104,
@@ -24069,7 +26512,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 105,
@@ -24098,7 +26545,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 106,
@@ -24127,7 +26578,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 107,
@@ -24156,7 +26611,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 108,
@@ -24185,7 +26644,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 109,
@@ -24214,7 +26677,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 110,
@@ -24246,7 +26713,35 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "corrected",
         "reviewNote": "已修订。原题只写“B代表”，依据现有诱发事件/信念/情绪结果/辩驳选项补全ABC理论背景，答案仍为B。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceOriginal": {
+          "stem": "\"B\"代表（ ）。",
+          "options": [
+            {
+              "key": "A",
+              "text": "诱发事件"
+            },
+            {
+              "key": "B",
+              "text": "个体的信念"
+            },
+            {
+              "key": "C",
+              "text": "情绪结果"
+            },
+            {
+              "key": "D",
+              "text": "辩驳"
+            }
+          ],
+          "differences": [
+            "stem"
+          ]
+        }
       },
       {
         "number": 111,
@@ -24275,7 +26770,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 112,
@@ -24304,7 +26803,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 113,
@@ -24333,7 +26836,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 114,
@@ -24362,7 +26869,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 115,
@@ -24391,7 +26902,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 116,
@@ -24420,7 +26935,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 117,
@@ -24449,7 +26968,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 118,
@@ -24478,7 +27001,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 119,
@@ -24507,7 +27034,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 120,
@@ -24536,7 +27067,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 121,
@@ -24565,7 +27100,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 122,
@@ -24594,7 +27133,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 123,
@@ -24623,7 +27166,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 124,
@@ -24652,7 +27199,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 125,
@@ -24681,7 +27232,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 126,
@@ -24710,7 +27265,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 127,
@@ -24739,7 +27298,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 128,
@@ -24768,7 +27331,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 129,
@@ -24797,7 +27364,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 130,
@@ -24826,7 +27397,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 131,
@@ -24855,7 +27430,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 132,
@@ -24884,7 +27463,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 133,
@@ -24913,7 +27496,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 134,
@@ -24942,7 +27529,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 135,
@@ -24971,7 +27562,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 136,
@@ -25000,7 +27595,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 137,
@@ -25029,7 +27628,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 138,
@@ -25058,7 +27661,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 139,
@@ -25090,7 +27697,11 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。未指定初步处理流程；建立信任是关系步骤，危险情况下安全应优先，当前“首要任务”缺少适用情境。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 140,
@@ -25119,7 +27730,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 141,
@@ -25148,7 +27763,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 142,
@@ -25177,7 +27796,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 143,
@@ -25206,7 +27829,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 144,
@@ -25235,7 +27862,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 145,
@@ -25264,7 +27895,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 146,
@@ -25293,7 +27928,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 147,
@@ -25322,7 +27961,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 148,
@@ -25351,7 +27994,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 149,
@@ -25380,7 +28027,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 150,
@@ -25409,7 +28060,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 151,
@@ -25439,7 +28094,12 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "C"
+        ]
       },
       {
         "number": 152,
@@ -25471,7 +28131,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 153,
@@ -25503,7 +28170,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 154,
@@ -25533,7 +28207,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ]
       },
       {
         "number": 155,
@@ -25565,7 +28244,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 156,
@@ -25596,7 +28282,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 157,
@@ -25628,7 +28320,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 158,
@@ -25660,7 +28359,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 159,
@@ -25691,7 +28397,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 160,
@@ -25723,7 +28435,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 161,
@@ -25753,7 +28472,12 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B",
+          "D"
+        ]
       },
       {
         "number": 162,
@@ -25784,7 +28508,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
+        ]
       },
       {
         "number": 163,
@@ -25814,7 +28544,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ]
       },
       {
         "number": 164,
@@ -25845,7 +28580,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 165,
@@ -25877,7 +28618,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 166,
@@ -25908,7 +28656,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 167,
@@ -25940,7 +28694,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 168,
@@ -25976,6 +28737,12 @@ window.EXAMS = [
         "reviewNote": "待核对，暂不判对错、不计分。荣格的Self通常译为自性，区别于ego自我；选项C仅写“自我”，无法确认是译名问题还是把ego误当原型。",
         "reviewSources": [
           "https://iaap.org/jung-analytical-psychology/short-articles-on-analytical-psychology/the-self-2/"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
         ]
       },
       {
@@ -26006,7 +28773,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ]
       },
       {
         "number": 170,
@@ -26037,7 +28809,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 171,
@@ -26069,7 +28847,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 172,
@@ -26101,7 +28886,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 173,
@@ -26133,7 +28925,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 174,
@@ -26170,6 +28969,13 @@ window.EXAMS = [
         "reviewNote": "待核对，暂不判对错、不计分。6月龄视敏度是否接近成人与测量方法及指标有关；新生儿转头定位也有个体差异，需核对教材给出的具体条件。",
         "reviewSources": [
           "https://www.aao.org/education/disease-review/typical-atypical-development-of-ocular-alignment-b"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
         ]
       },
       {
@@ -26202,7 +29008,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 176,
@@ -26239,7 +29052,39 @@ window.EXAMS = [
         "reviewSources": [
           "https://aspe.hhs.gov/sites/default/files/migrated_legacy_files//41166/inatrpt.pdf",
           "https://journals.sagepub.com/doi/10.1177/00030651000480041801"
-        ]
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "sourceOriginal": {
+          "stem": "安斯沃思划分的依恋类型包括（ ）。",
+          "options": [
+            {
+              "key": "A",
+              "text": "安全型"
+            },
+            {
+              "key": "B",
+              "text": "回避型"
+            },
+            {
+              "key": "C",
+              "text": "抗拒/矛盾型"
+            },
+            {
+              "key": "D",
+              "text": "混乱型"
+            }
+          ],
+          "differences": [
+            "stem",
+            "answer"
+          ]
+        }
       },
       {
         "number": 177,
@@ -26270,7 +29115,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 178,
@@ -26301,7 +29152,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
+        ]
       },
       {
         "number": 179,
@@ -26332,7 +29189,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 180,
@@ -26366,7 +29229,13 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。环性心境障碍常列于双相及相关障碍，不能不注明标准就与双相I、II型作为同级“临床分型”混写。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 181,
@@ -26397,7 +29266,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 182,
@@ -26428,7 +29303,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 183,
@@ -26460,7 +29341,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 184,
@@ -26491,7 +29379,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 185,
@@ -26521,7 +29415,12 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B",
+          "C"
+        ]
       },
       {
         "number": 186,
@@ -26552,7 +29451,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 187,
@@ -26582,7 +29487,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ]
       },
       {
         "number": 188,
@@ -26613,7 +29523,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
+        ]
       },
       {
         "number": 189,
@@ -26644,7 +29560,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 190,
@@ -26675,7 +29597,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 191,
@@ -26708,7 +29636,12 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。存在共同咨询师带领和联合会谈等安排，题干未限定基本服务形式，简单按人数排除C、D的范围过宽。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ]
       },
       {
         "number": 192,
@@ -26740,7 +29673,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 193,
@@ -26770,7 +29710,12 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B",
+          "C"
+        ]
       },
       {
         "number": 194,
@@ -26800,7 +29745,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ]
       },
       {
         "number": 195,
@@ -26831,7 +29781,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 196,
@@ -26863,7 +29819,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 197,
@@ -26894,7 +29857,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
+        ]
       },
       {
         "number": 198,
@@ -26926,7 +29895,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 199,
@@ -26957,7 +29933,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 200,
@@ -26993,6 +29975,12 @@ window.EXAMS = [
         "reviewNote": "适用条件提示。涉及自伤或自杀时应评估危险程度；保密例外不等于无条件披露全部资料，应结合严重危险、适用规定和最小必要原则。",
         "reviewSources": [
           "https://journal.psych.ac.cn/xlxb/article/2018/0439-755X/0439-755X-50-11-1314.shtml"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
         ]
       },
       {
@@ -27005,7 +29993,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 202,
@@ -27017,7 +30009,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 203,
@@ -27029,7 +30025,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 204,
@@ -27041,7 +30041,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 205,
@@ -27053,7 +30057,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 206,
@@ -27065,7 +30073,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 207,
@@ -27077,7 +30089,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 208,
@@ -27089,7 +30105,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 209,
@@ -27101,7 +30121,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 210,
@@ -27113,7 +30137,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 211,
@@ -27125,7 +30153,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 212,
@@ -27137,7 +30169,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 213,
@@ -27149,7 +30185,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 214,
@@ -27161,7 +30201,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 215,
@@ -27173,7 +30217,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 216,
@@ -27188,7 +30236,11 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "conditional_note",
         "reviewNote": "适用条件提示。网络交流可能增加自我暴露，但不保证完全披露，也不代表客观隐私风险较低。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 217,
@@ -27200,7 +30252,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 218,
@@ -27212,7 +30268,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 219,
@@ -27224,7 +30284,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 220,
@@ -27236,7 +30300,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 221,
@@ -27248,7 +30316,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 222,
@@ -27260,7 +30332,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 223,
@@ -27272,7 +30348,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 224,
@@ -27284,7 +30364,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 225,
@@ -27296,7 +30380,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 226,
@@ -27308,7 +30396,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 227,
@@ -27320,7 +30412,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 228,
@@ -27332,7 +30428,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 229,
@@ -27344,7 +30444,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 230,
@@ -27356,7 +30460,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 231,
@@ -27368,7 +30476,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 232,
@@ -27380,7 +30492,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 233,
@@ -27392,7 +30508,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 234,
@@ -27404,7 +30524,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 235,
@@ -27416,7 +30540,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 236,
@@ -27428,7 +30556,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 237,
@@ -27440,7 +30572,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 238,
@@ -27457,6 +30593,10 @@ window.EXAMS = [
         "reviewNote": "待核对，暂不判对错、不计分。与本卷114题接受临床治愈者的表述存在范围冲突；心理咨询不得独立诊疗精神障碍，不等于排除所有康复及支持性服务，题干需限定。",
         "reviewSources": [
           "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992810.html"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
         ]
       },
       {
@@ -27472,7 +30612,11 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。短程心理咨询时长随流派、频次及问题不同，未给教材定义，不能仅凭“3个月左右”稳定判错。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 240,
@@ -27484,7 +30628,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 241,
@@ -27496,7 +30644,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 242,
@@ -27508,7 +30660,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 243,
@@ -27520,7 +30676,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 244,
@@ -27532,7 +30692,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 245,
@@ -27544,7 +30708,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 246,
@@ -27556,7 +30724,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 247,
@@ -27568,7 +30740,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 248,
@@ -27580,7 +30756,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 249,
@@ -27592,7 +30772,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 250,
@@ -27604,11 +30788,22 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       }
     ],
     "hasAnswers": true,
-    "answerCount": 250
+    "answerCount": 250,
+    "sourceVerification": {
+      "date": "2026-12-08",
+      "questionCount": 250,
+      "answerCount": 250,
+      "scope": "正文、选项、案例和原卷答案表逐题核对；不等于知识正确性认证",
+      "sha256": "a76346ebbbc5be57a021750cd828556cbb6d95a7a905c71fe187d4c867e806fc"
+    }
   },
   {
     "id": "psychology-2",
@@ -27642,7 +30837,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 2,
@@ -27671,7 +30870,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 3,
@@ -27700,7 +30903,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 4,
@@ -27729,7 +30936,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 5,
@@ -27758,7 +30969,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 6,
@@ -27787,7 +31002,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 7,
@@ -27816,7 +31035,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 8,
@@ -27845,7 +31068,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 9,
@@ -27874,7 +31101,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 10,
@@ -27903,7 +31134,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 11,
@@ -27932,7 +31167,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 12,
@@ -27961,7 +31200,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 13,
@@ -27990,7 +31233,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 14,
@@ -28019,7 +31266,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 15,
@@ -28048,7 +31299,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 16,
@@ -28077,7 +31332,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 17,
@@ -28106,7 +31365,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 18,
@@ -28138,7 +31401,11 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。内隐与外显的区分在于是否依赖有意识提取，不是由材料是否为文字决定；文字启动也可测内隐记忆，当前排除C的依据不足。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 19,
@@ -28167,7 +31434,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 20,
@@ -28196,7 +31467,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 21,
@@ -28225,7 +31500,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 22,
@@ -28254,7 +31533,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 23,
@@ -28283,7 +31566,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 24,
@@ -28312,7 +31599,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 25,
@@ -28341,7 +31632,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 26,
@@ -28370,7 +31665,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 27,
@@ -28402,7 +31701,11 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。参考答案B解释的是意识经验的连续性，不能直接充当能动性的定义；A、C、D也不是相应定义，本题需重写。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 28,
@@ -28431,7 +31734,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 29,
@@ -28463,7 +31770,11 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。社会心理学可研究人格特质与社会环境的互动，B并非绝对不在研究范围内；题干应限定主要典型研究领域或学科划分口径。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 30,
@@ -28492,7 +31803,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 31,
@@ -28521,7 +31836,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 32,
@@ -28550,7 +31869,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 33,
@@ -28579,7 +31902,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 34,
@@ -28608,7 +31935,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 35,
@@ -28637,7 +31968,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 36,
@@ -28666,7 +32001,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 37,
@@ -28695,7 +32034,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 38,
@@ -28724,7 +32067,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 39,
@@ -28753,7 +32100,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 40,
@@ -28782,7 +32133,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 41,
@@ -28814,7 +32169,35 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "corrected",
         "reviewNote": "已修订。题干补充“从内因与外因的维度看”，避免外因与稳定性两个维度同时成立造成单选歧义，答案仍为B。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceOriginal": {
+          "stem": "\"将考试失败归因于\"题目太难\"\"属于（ ）。",
+          "options": [
+            {
+              "key": "A",
+              "text": "内因归因"
+            },
+            {
+              "key": "B",
+              "text": "外因归因"
+            },
+            {
+              "key": "C",
+              "text": "稳定归因"
+            },
+            {
+              "key": "D",
+              "text": "可控归因"
+            }
+          ],
+          "differences": [
+            "stem"
+          ]
+        }
       },
       {
         "number": 42,
@@ -28843,7 +32226,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 43,
@@ -28872,7 +32259,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 44,
@@ -28901,7 +32292,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 45,
@@ -28930,7 +32325,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 46,
@@ -28959,7 +32358,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 47,
@@ -28988,7 +32391,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 48,
@@ -29017,7 +32424,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 49,
@@ -29046,7 +32457,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 50,
@@ -29075,7 +32490,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 51,
@@ -29104,7 +32523,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 52,
@@ -29133,7 +32556,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 53,
@@ -29162,7 +32589,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 54,
@@ -29191,7 +32622,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 55,
@@ -29225,7 +32660,35 @@ window.EXAMS = [
         "reviewNote": "已修订。社会兴趣属于阿德勒个体心理学，原题误写为埃里克森；更正人物，答案仍为B。",
         "reviewSources": [
           "https://dictionary.apa.org/social-interest"
-        ]
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceOriginal": {
+          "stem": "埃里克森认为心理健康的核心是（ ）。",
+          "options": [
+            {
+              "key": "A",
+              "text": "自我效能"
+            },
+            {
+              "key": "B",
+              "text": "社会兴趣"
+            },
+            {
+              "key": "C",
+              "text": "潜意识整合"
+            },
+            {
+              "key": "D",
+              "text": "认知重构"
+            }
+          ],
+          "differences": [
+            "stem"
+          ]
+        }
       },
       {
         "number": 56,
@@ -29254,7 +32717,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 57,
@@ -29283,7 +32750,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 58,
@@ -29312,7 +32783,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 59,
@@ -29341,7 +32816,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 60,
@@ -29370,7 +32849,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 61,
@@ -29399,7 +32882,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 62,
@@ -29428,7 +32915,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 63,
@@ -29457,7 +32948,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 64,
@@ -29486,7 +32981,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 65,
@@ -29515,7 +33014,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 66,
@@ -29544,7 +33047,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 67,
@@ -29573,7 +33080,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 68,
@@ -29602,7 +33113,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 69,
@@ -29631,7 +33146,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 70,
@@ -29660,7 +33179,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 71,
@@ -29689,7 +33212,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 72,
@@ -29718,7 +33245,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 73,
@@ -29752,6 +33283,10 @@ window.EXAMS = [
         "reviewNote": "待核对，暂不判对错、不计分。8—12个月可表现寻找被遮挡物体，18—24个月涉及更完整的表征与不可见位移；题干“获得”未区分初现与完全形成。",
         "reviewSources": [
           "https://ilabs.uw.edu/sites/default/files/09Moore_Meltzoff_Numerical%20Identity_Obj%20Perm.pdf"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
         ]
       },
       {
@@ -29781,7 +33316,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 75,
@@ -29810,7 +33349,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 76,
@@ -29839,7 +33382,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 77,
@@ -29868,7 +33415,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 78,
@@ -29897,7 +33448,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 79,
@@ -29926,7 +33481,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 80,
@@ -29955,7 +33514,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 81,
@@ -29984,7 +33547,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 82,
@@ -30016,7 +33583,11 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。社会性微笑的出现有月龄范围和定义差异；当前缺少常见约2月龄的选项，1月龄作为“最早”也需原教材支持。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 83,
@@ -30045,7 +33616,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 84,
@@ -30074,7 +33649,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 85,
@@ -30103,7 +33682,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 86,
@@ -30132,7 +33715,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 87,
@@ -30161,7 +33748,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 88,
@@ -30190,7 +33781,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 89,
@@ -30219,7 +33814,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 90,
@@ -30251,7 +33850,11 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。仅凭闭眼看到人像，无法区分表象、入睡相关体验与假性幻觉；缺少主观定位、非随意性及现实检验等信息。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 91,
@@ -30280,7 +33883,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 92,
@@ -30309,7 +33916,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 93,
@@ -30338,7 +33949,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 94,
@@ -30367,7 +33982,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 95,
@@ -30396,7 +34015,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 96,
@@ -30425,7 +34048,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 97,
@@ -30454,7 +34081,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 98,
@@ -30486,7 +34117,11 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。躁狂症状不等于满足躁狂发作标准，还需考虑持续时间、严重程度及物质/躯体因素，题干不足以直接作出诊断。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 99,
@@ -30515,7 +34150,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 100,
@@ -30544,7 +34183,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 101,
@@ -30573,7 +34216,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 102,
@@ -30602,7 +34249,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 103,
@@ -30631,7 +34282,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 104,
@@ -30660,7 +34315,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 105,
@@ -30689,7 +34348,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 106,
@@ -30718,7 +34381,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 107,
@@ -30747,7 +34414,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 108,
@@ -30776,7 +34447,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 109,
@@ -30805,7 +34480,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 110,
@@ -30834,7 +34513,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 111,
@@ -30863,7 +34546,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 112,
@@ -30892,7 +34579,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 113,
@@ -30921,7 +34612,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 114,
@@ -30950,7 +34645,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 115,
@@ -30979,7 +34678,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 116,
@@ -31008,7 +34711,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 117,
@@ -31042,6 +34749,10 @@ window.EXAMS = [
         "reviewNote": "待核对，暂不判对错、不计分。结束咨询既需关注来访者的分离情绪，也需咨询师觉察自身体验；A与B都可能成立，单选题缺少限定。",
         "reviewSources": [
           "https://journal.psych.ac.cn/xlxb/article/2018/0439-755X/0439-755X-50-11-1314.shtml"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
         ]
       },
       {
@@ -31071,7 +34782,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 119,
@@ -31100,7 +34815,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 120,
@@ -31129,7 +34848,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 121,
@@ -31158,7 +34881,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 122,
@@ -31187,7 +34914,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 123,
@@ -31216,7 +34947,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 124,
@@ -31245,7 +34980,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 125,
@@ -31274,7 +35013,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 126,
@@ -31303,7 +35046,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 127,
@@ -31332,7 +35079,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 128,
@@ -31361,7 +35112,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 129,
@@ -31390,7 +35145,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 130,
@@ -31419,7 +35178,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 131,
@@ -31448,7 +35211,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 132,
@@ -31480,7 +35247,11 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。外控与情绪导向、回避应对可能相关；题目未限定所采用的理论分类或研究，B与C的唯一性不足，需核对教材。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 133,
@@ -31509,7 +35280,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 134,
@@ -31538,7 +35313,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 135,
@@ -31567,7 +35346,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 136,
@@ -31596,7 +35379,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 137,
@@ -31631,6 +35418,10 @@ window.EXAMS = [
         "reviewSources": [
           "https://rsc.glut.edu.cn/__local/2/82/AE/35A743B82567501C4AC2BC6E806_91AF2534_F6581.pdf?e=.pdf",
           "https://www.sss.tsinghua.edu.cn/info/1074/2005.htm"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
         ]
       },
       {
@@ -31660,7 +35451,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 139,
@@ -31689,7 +35484,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 140,
@@ -31718,7 +35517,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 141,
@@ -31747,7 +35550,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 142,
@@ -31776,7 +35583,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 143,
@@ -31805,7 +35616,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 144,
@@ -31834,7 +35649,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 145,
@@ -31863,7 +35682,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 146,
@@ -31892,7 +35715,11 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ]
       },
       {
         "number": 147,
@@ -31921,7 +35748,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 148,
@@ -31950,7 +35781,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 149,
@@ -31979,7 +35814,11 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ]
       },
       {
         "number": 150,
@@ -32008,7 +35847,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 151,
@@ -32039,7 +35882,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
+        ]
       },
       {
         "number": 152,
@@ -32071,7 +35920,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 153,
@@ -32107,6 +35963,12 @@ window.EXAMS = [
         "reviewNote": "待核对，暂不判对错、不计分。部分星形胶质细胞存在谷氨酸胶质递质传递证据；排除D需限定基础教材的术语与研究范围，不能当作普遍否定。",
         "reviewSources": [
           "https://www.nature.com/articles/s41586-023-06502-w"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
         ]
       },
       {
@@ -32138,7 +36000,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 155,
@@ -32170,7 +36038,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 156,
@@ -32203,7 +36078,36 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "corrected",
         "reviewNote": "已修订。整理重复的题干措辞，保留心境知识点和答案AC。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "C"
+        ],
+        "sourceOriginal": {
+          "stem": "关于心境的特点的叙述，正确的包括心境（ ）。",
+          "options": [
+            {
+              "key": "A",
+              "text": "具有弥散性"
+            },
+            {
+              "key": "B",
+              "text": "是一种短暂爆发的情绪"
+            },
+            {
+              "key": "C",
+              "text": "受世界观、人生观、价值观影响"
+            },
+            {
+              "key": "D",
+              "text": "是对特定事件的直接反应"
+            }
+          ],
+          "differences": [
+            "stem"
+          ]
+        }
       },
       {
         "number": 157,
@@ -32234,7 +36138,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 158,
@@ -32265,7 +36175,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 159,
@@ -32297,7 +36213,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 160,
@@ -32327,7 +36250,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ]
       },
       {
         "number": 161,
@@ -32359,7 +36287,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 162,
@@ -32390,7 +36325,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 163,
@@ -32421,7 +36362,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 164,
@@ -32452,7 +36399,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 165,
@@ -32483,7 +36436,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 166,
@@ -32514,7 +36473,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 167,
@@ -32544,7 +36509,12 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "C"
+        ]
       },
       {
         "number": 168,
@@ -32575,7 +36545,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 169,
@@ -32607,7 +36583,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 170,
@@ -32638,7 +36621,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 171,
@@ -32670,7 +36659,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 172,
@@ -32702,7 +36698,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 173,
@@ -32733,7 +36736,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 174,
@@ -32765,7 +36774,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 175,
@@ -32797,7 +36813,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 176,
@@ -32829,7 +36852,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 177,
@@ -32861,7 +36891,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 178,
@@ -32892,7 +36929,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
+        ]
       },
       {
         "number": 179,
@@ -32923,7 +36966,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 180,
@@ -32955,7 +37004,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 181,
@@ -32991,6 +37047,12 @@ window.EXAMS = [
         "reviewNote": "待核对，暂不判对错、不计分。DSM-5/ICD-11的喂养和进食障碍含异食症；题干“主要”可能沿用较窄旧分类，需注明标准后再确定是否排除D。",
         "reviewSources": [
           "https://www.nhc.gov.cn/yzygj/c100068/202012/b4305ace9e14440792eb76d29602c88a/files/1733998716447_88723.pdf"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
         ]
       },
       {
@@ -33027,6 +37089,12 @@ window.EXAMS = [
         "reviewNote": "适用条件提示。人格障碍模式常在青春期或成年早期显现，不宜把青春期理解为所有人的绝对起病时点。",
         "reviewSources": [
           "https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/overview-of-personality-disorders"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
         ]
       },
       {
@@ -33058,7 +37126,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
+        ]
       },
       {
         "number": 184,
@@ -33088,7 +37162,12 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "C"
+        ]
       },
       {
         "number": 185,
@@ -33119,7 +37198,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 186,
@@ -33151,7 +37236,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 187,
@@ -33182,7 +37274,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 188,
@@ -33212,7 +37310,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ]
       },
       {
         "number": 189,
@@ -33243,7 +37346,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 190,
@@ -33275,7 +37384,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 191,
@@ -33307,7 +37423,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 192,
@@ -33339,7 +37462,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 193,
@@ -33371,7 +37501,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 194,
@@ -33402,7 +37539,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 195,
@@ -33433,7 +37576,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 196,
@@ -33465,7 +37614,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 197,
@@ -33497,7 +37653,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 198,
@@ -33529,7 +37692,14 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
       },
       {
         "number": 199,
@@ -33560,7 +37730,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ]
       },
       {
         "number": 200,
@@ -33597,6 +37773,13 @@ window.EXAMS = [
         "reviewNote": "适用条件提示。此处的问题评估/诊断应理解为执业范围内心理评估，不包括心理咨询师独立诊断精神障碍。",
         "reviewSources": [
           "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992810.html"
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
         ]
       },
       {
@@ -33609,7 +37792,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 202,
@@ -33621,7 +37808,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 203,
@@ -33636,7 +37827,11 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "pending",
         "reviewNote": "待核对，暂不判对错、不计分。神经冲动沿神经纤维的传导与跨突触的信息传递不是同一概念；原题把电传导与化学传递混写，需明确范围。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 204,
@@ -33648,7 +37843,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 205,
@@ -33660,7 +37859,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 206,
@@ -33672,7 +37875,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 207,
@@ -33684,7 +37891,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 208,
@@ -33696,7 +37907,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 209,
@@ -33708,7 +37923,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 210,
@@ -33720,7 +37939,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 211,
@@ -33732,7 +37955,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 212,
@@ -33744,7 +37971,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 213,
@@ -33756,7 +37987,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 214,
@@ -33768,7 +38003,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 215,
@@ -33780,7 +38019,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 216,
@@ -33792,7 +38035,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 217,
@@ -33804,7 +38051,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 218,
@@ -33816,7 +38067,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 219,
@@ -33828,7 +38083,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 220,
@@ -33840,7 +38099,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 221,
@@ -33852,7 +38115,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 222,
@@ -33864,7 +38131,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 223,
@@ -33876,7 +38147,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 224,
@@ -33888,7 +38163,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 225,
@@ -33900,7 +38179,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 226,
@@ -33912,7 +38195,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 227,
@@ -33924,7 +38211,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 228,
@@ -33936,7 +38227,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 229,
@@ -33948,7 +38243,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 230,
@@ -33960,7 +38259,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 231,
@@ -33972,7 +38275,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 232,
@@ -33984,7 +38291,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 233,
@@ -33996,7 +38307,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 234,
@@ -34008,7 +38323,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 235,
@@ -34020,7 +38339,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 236,
@@ -34032,7 +38355,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 237,
@@ -34044,7 +38371,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 238,
@@ -34056,7 +38387,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 239,
@@ -34068,7 +38403,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 240,
@@ -34080,7 +38419,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 241,
@@ -34092,7 +38435,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 242,
@@ -34104,7 +38451,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 243,
@@ -34116,7 +38467,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 244,
@@ -34128,7 +38483,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 245,
@@ -34140,7 +38499,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 246,
@@ -34152,7 +38515,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 247,
@@ -34164,7 +38531,11 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       },
       {
         "number": 248,
@@ -34176,7 +38547,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 249,
@@ -34188,7 +38563,11 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ]
       },
       {
         "number": 250,
@@ -34200,10 +38579,21 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ]
       }
     ],
     "hasAnswers": true,
-    "answerCount": 250
+    "answerCount": 250,
+    "sourceVerification": {
+      "date": "2026-12-08",
+      "questionCount": 250,
+      "answerCount": 250,
+      "scope": "正文、选项、案例和原卷答案表逐题核对；不等于知识正确性认证",
+      "sha256": "eac70f27855180bda4c4eb15c8b91f415d6108cf1ed4b2c7096415461dfc64e4"
+    }
   }
 ];

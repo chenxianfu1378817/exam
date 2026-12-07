@@ -31,7 +31,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 2,
@@ -60,7 +65,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 3,
@@ -89,7 +99,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 4,
@@ -118,7 +133,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 5,
@@ -147,7 +167,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 6,
@@ -176,7 +201,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 7,
@@ -205,7 +235,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 8,
@@ -234,7 +269,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 9,
@@ -263,7 +303,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 10,
@@ -292,7 +337,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 11,
@@ -321,7 +371,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 12,
@@ -350,7 +405,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 13,
@@ -379,7 +439,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 14,
@@ -408,7 +473,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 15,
@@ -437,7 +507,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 16,
@@ -466,7 +541,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 17,
@@ -495,7 +575,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 18,
@@ -524,7 +609,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 19,
@@ -553,7 +643,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 20,
@@ -582,7 +677,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 21,
@@ -611,7 +711,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 22,
@@ -640,7 +745,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 23,
@@ -669,7 +779,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 24,
@@ -698,7 +813,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 25,
@@ -727,7 +847,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 26,
@@ -756,7 +881,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 27,
@@ -785,7 +915,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 28,
@@ -814,7 +949,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 29,
@@ -843,7 +983,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 30,
@@ -872,7 +1017,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 31,
@@ -901,7 +1051,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 32,
@@ -930,7 +1085,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 33,
@@ -959,7 +1119,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 34,
@@ -988,7 +1153,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 35,
@@ -1017,7 +1187,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 36,
@@ -1046,7 +1221,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 37,
@@ -1075,7 +1255,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 38,
@@ -1104,7 +1289,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 39,
@@ -1133,7 +1323,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 40,
@@ -1162,7 +1357,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 41,
@@ -1191,7 +1391,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 42,
@@ -1220,7 +1425,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 43,
@@ -1249,7 +1459,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 44,
@@ -1278,7 +1493,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 45,
@@ -1307,7 +1527,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 46,
@@ -1336,7 +1561,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 47,
@@ -1365,7 +1595,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 48,
@@ -1394,7 +1629,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 49,
@@ -1423,7 +1663,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 50,
@@ -1452,7 +1697,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 51,
@@ -1481,7 +1731,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 52,
@@ -1510,7 +1765,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 53,
@@ -1539,7 +1799,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 54,
@@ -1568,7 +1833,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 55,
@@ -1597,7 +1867,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 56,
@@ -1626,7 +1901,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 57,
@@ -1655,7 +1935,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 58,
@@ -1684,7 +1969,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 59,
@@ -1713,7 +2003,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 60,
@@ -1742,7 +2037,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 61,
@@ -1771,7 +2071,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 62,
@@ -1800,7 +2105,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 63,
@@ -1829,7 +2139,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 64,
@@ -1858,7 +2173,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 65,
@@ -1887,7 +2207,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 66,
@@ -1916,7 +2241,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 67,
@@ -1945,7 +2275,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 68,
@@ -1974,7 +2309,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 69,
@@ -2003,7 +2343,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 70,
@@ -2032,7 +2377,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 71,
@@ -2061,7 +2411,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 72,
@@ -2090,7 +2445,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 73,
@@ -2119,7 +2479,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 74,
@@ -2148,7 +2513,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 75,
@@ -2177,7 +2547,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 76,
@@ -2206,7 +2581,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 77,
@@ -2235,7 +2615,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 78,
@@ -2264,7 +2649,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 79,
@@ -2293,7 +2683,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 80,
@@ -2322,7 +2717,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 81,
@@ -2351,7 +2751,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 82,
@@ -2380,7 +2785,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 83,
@@ -2409,7 +2819,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 84,
@@ -2438,7 +2853,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 85,
@@ -2467,7 +2887,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 86,
@@ -2496,7 +2921,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 87,
@@ -2525,7 +2955,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 88,
@@ -2554,7 +2989,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 89,
@@ -2583,7 +3023,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 90,
@@ -2612,7 +3057,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 91,
@@ -2641,7 +3091,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 92,
@@ -2670,7 +3125,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 93,
@@ -2699,7 +3159,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 94,
@@ -2728,7 +3193,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 95,
@@ -2757,7 +3227,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 96,
@@ -2786,7 +3261,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 97,
@@ -2815,7 +3295,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 98,
@@ -2844,7 +3329,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 99,
@@ -2873,7 +3363,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 100,
@@ -2902,7 +3397,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 101,
@@ -2933,7 +3433,14 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 102,
@@ -2965,7 +3472,15 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 103,
@@ -2996,7 +3511,14 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B",
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 104,
@@ -3026,7 +3548,13 @@ window.EXAMS = [
           "A",
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 105,
@@ -3056,7 +3584,13 @@ window.EXAMS = [
           "A",
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 106,
@@ -3089,7 +3623,37 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "corrected",
         "reviewNote": "已修订。选项C的“安全需要量”更正为“安全需要”。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading",
+        "sourceOriginal": {
+          "stem": "按照马斯洛的理论，免于恐惧的需要属于（ ）。",
+          "options": [
+            {
+              "key": "A",
+              "text": "生理需要"
+            },
+            {
+              "key": "B",
+              "text": "生长性需要"
+            },
+            {
+              "key": "C",
+              "text": "安全需要量"
+            },
+            {
+              "key": "D",
+              "text": "缺失性需要"
+            }
+          ],
+          "differences": [
+            "option_C"
+          ]
+        }
       },
       {
         "number": 107,
@@ -3120,7 +3684,14 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 108,
@@ -3151,7 +3722,14 @@ window.EXAMS = [
           "B",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 109,
@@ -3182,7 +3760,14 @@ window.EXAMS = [
           "B",
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 110,
@@ -3213,9 +3798,15 @@ window.EXAMS = [
           "B"
         ],
         "explanation": "",
-        "reviewStatus": "pending",
-        "reviewNote": "待核对，暂不判对错、不计分。选项C“敢于尝试”和D“严于律己”与提问方式不是同一类别，疑似原题选项错配，需核对Word；原答案AB暂保留。",
-        "reviewSources": []
+        "reviewStatus": "source_resolved",
+        "reviewNote": "原件已核对：本题标蓝答案为AB。C“敢于尝试”和D“严于律己”是原卷现有选项，网站没有转录错配；按原卷标记AB评分，保留原卷编排说明。",
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 111,
@@ -3247,7 +3838,15 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 112,
@@ -3277,7 +3876,13 @@ window.EXAMS = [
           "B",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 113,
@@ -3308,7 +3913,14 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B",
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 114,
@@ -3339,7 +3951,14 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 115,
@@ -3369,7 +3988,13 @@ window.EXAMS = [
           "A",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 116,
@@ -3401,7 +4026,15 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 117,
@@ -3432,7 +4065,14 @@ window.EXAMS = [
           "B",
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 118,
@@ -3463,7 +4103,14 @@ window.EXAMS = [
           "B",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 119,
@@ -3494,7 +4141,14 @@ window.EXAMS = [
           "B",
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 120,
@@ -3524,7 +4178,13 @@ window.EXAMS = [
           "B",
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B",
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 121,
@@ -3555,7 +4215,14 @@ window.EXAMS = [
           "B",
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 122,
@@ -3586,7 +4253,14 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 123,
@@ -3617,7 +4291,14 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 124,
@@ -3648,7 +4329,14 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B",
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 125,
@@ -3679,7 +4367,14 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B",
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 126,
@@ -3700,7 +4395,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 127,
@@ -3721,7 +4421,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 128,
@@ -3742,7 +4447,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 129,
@@ -3763,7 +4473,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 130,
@@ -3784,7 +4499,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 131,
@@ -3805,7 +4525,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 132,
@@ -3826,7 +4551,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 133,
@@ -3847,7 +4577,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 134,
@@ -3873,7 +4608,12 @@ window.EXAMS = [
         "reviewNote": "适用条件提示。转介中介绍情况仍需遵守知情同意、保密及最小必要原则。",
         "reviewSources": [
           "https://journal.psych.ac.cn/xlxb/article/2018/0439-755X/0439-755X-50-11-1314.shtml"
-        ]
+        ],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 135,
@@ -3894,7 +4634,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 136,
@@ -3915,7 +4660,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 137,
@@ -3939,7 +4689,28 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "corrected",
         "reviewNote": "已修订。题干末尾缺少“阶段”，补全表述，答案不变。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading",
+        "sourceOriginal": {
+          "stem": "根据心理能量所指向的身体部位，弗洛伊德把心理发展分为5个。",
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "differences": [
+            "stem"
+          ]
+        }
       },
       {
         "number": 138,
@@ -3960,7 +4731,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 139,
@@ -3981,7 +4757,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 140,
@@ -4002,7 +4783,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 141,
@@ -4023,7 +4809,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 142,
@@ -4044,7 +4835,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 143,
@@ -4065,7 +4861,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 144,
@@ -4086,7 +4887,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 145,
@@ -4107,7 +4913,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 146,
@@ -4128,7 +4939,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 147,
@@ -4149,7 +4965,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 148,
@@ -4170,7 +4991,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 149,
@@ -4191,7 +5017,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 150,
@@ -4212,11 +5043,24 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       }
     ],
     "hasAnswers": true,
-    "answerCount": 150
+    "answerCount": 150,
+    "sourceVerification": {
+      "date": "2026-12-08",
+      "questionCount": 150,
+      "answerCount": 150,
+      "answerMethod": "蓝色选项字母底纹（3670FF）",
+      "scope": "正文、选项及蓝色底纹答案标记逐题核对；不等于知识正确性认证",
+      "sha256": "187e99abfd637b7d61cb83dbc891928ff8b3dfe7e91e1bab7bc6c0eda207e8b4"
+    }
   },
   {
     "id": "practice-2",
@@ -4250,7 +5094,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 2,
@@ -4279,7 +5128,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 3,
@@ -4308,7 +5162,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 4,
@@ -4337,7 +5196,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 5,
@@ -4366,7 +5230,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 6,
@@ -4395,7 +5264,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 7,
@@ -4424,7 +5298,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 8,
@@ -4453,7 +5332,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 9,
@@ -4482,7 +5366,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 10,
@@ -4511,7 +5400,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 11,
@@ -4540,7 +5434,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 12,
@@ -4569,7 +5468,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 13,
@@ -4598,7 +5502,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 14,
@@ -4627,7 +5536,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 15,
@@ -4656,7 +5570,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 16,
@@ -4685,7 +5604,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 17,
@@ -4714,7 +5638,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 18,
@@ -4743,7 +5672,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 19,
@@ -4772,7 +5706,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 20,
@@ -4801,7 +5740,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 21,
@@ -4830,7 +5774,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 22,
@@ -4859,7 +5808,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 23,
@@ -4888,7 +5842,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 24,
@@ -4917,7 +5876,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 25,
@@ -4946,7 +5910,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 26,
@@ -4975,7 +5944,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 27,
@@ -5004,7 +5978,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 28,
@@ -5033,7 +6012,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 29,
@@ -5062,7 +6046,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 30,
@@ -5091,7 +6080,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 31,
@@ -5120,7 +6114,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 32,
@@ -5149,7 +6148,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 33,
@@ -5178,7 +6182,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 34,
@@ -5207,7 +6216,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 35,
@@ -5236,7 +6250,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 36,
@@ -5265,7 +6284,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 37,
@@ -5294,7 +6318,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 38,
@@ -5323,7 +6352,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 39,
@@ -5352,7 +6386,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 40,
@@ -5381,7 +6420,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 41,
@@ -5410,7 +6454,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 42,
@@ -5439,7 +6488,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 43,
@@ -5468,7 +6522,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 44,
@@ -5497,7 +6556,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 45,
@@ -5526,7 +6590,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 46,
@@ -5555,7 +6624,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 47,
@@ -5584,7 +6658,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 48,
@@ -5613,7 +6692,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 49,
@@ -5642,7 +6726,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 50,
@@ -5671,7 +6760,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 51,
@@ -5700,7 +6794,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 52,
@@ -5729,7 +6828,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 53,
@@ -5758,7 +6862,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 54,
@@ -5787,7 +6896,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 55,
@@ -5816,7 +6930,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 56,
@@ -5845,7 +6964,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 57,
@@ -5874,7 +6998,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 58,
@@ -5903,7 +7032,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 59,
@@ -5932,7 +7066,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 60,
@@ -5961,7 +7100,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 61,
@@ -5990,7 +7134,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 62,
@@ -6019,7 +7168,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 63,
@@ -6048,7 +7202,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 64,
@@ -6077,7 +7236,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 65,
@@ -6106,7 +7270,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 66,
@@ -6135,7 +7304,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 67,
@@ -6164,7 +7338,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 68,
@@ -6193,7 +7372,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 69,
@@ -6222,7 +7406,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 70,
@@ -6251,7 +7440,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 71,
@@ -6280,7 +7474,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 72,
@@ -6309,7 +7508,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 73,
@@ -6338,7 +7542,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 74,
@@ -6367,7 +7576,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 75,
@@ -6396,7 +7610,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 76,
@@ -6425,7 +7644,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 77,
@@ -6454,7 +7678,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 78,
@@ -6483,7 +7712,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 79,
@@ -6512,7 +7746,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 80,
@@ -6541,7 +7780,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 81,
@@ -6570,7 +7814,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 82,
@@ -6599,7 +7848,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 83,
@@ -6628,7 +7882,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 84,
@@ -6657,7 +7916,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 85,
@@ -6686,7 +7950,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 86,
@@ -6715,7 +7984,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 87,
@@ -6744,7 +8018,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 88,
@@ -6773,7 +8052,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 89,
@@ -6802,7 +8086,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 90,
@@ -6831,7 +8120,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 91,
@@ -6860,7 +8154,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 92,
@@ -6892,7 +8191,36 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "corrected",
         "reviewNote": "已修订。选项A“婴儿期限”更正为“婴儿期”。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading",
+        "sourceOriginal": {
+          "stem": "口头言语发展的关键时期是（ ）。",
+          "options": [
+            {
+              "key": "A",
+              "text": "婴儿期限"
+            },
+            {
+              "key": "B",
+              "text": "童年期"
+            },
+            {
+              "key": "C",
+              "text": "幼儿期"
+            },
+            {
+              "key": "D",
+              "text": "婴儿早期"
+            }
+          ],
+          "differences": [
+            "option_A"
+          ]
+        }
       },
       {
         "number": 93,
@@ -6921,7 +8249,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 94,
@@ -6950,7 +8283,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 95,
@@ -6979,7 +8317,12 @@ window.EXAMS = [
         "answer": [
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 96,
@@ -7008,7 +8351,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 97,
@@ -7037,7 +8385,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 98,
@@ -7066,7 +8419,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 99,
@@ -7095,7 +8453,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 100,
@@ -7124,7 +8487,12 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 101,
@@ -7155,7 +8523,14 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B",
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 102,
@@ -7186,7 +8561,14 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B",
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 103,
@@ -7218,7 +8600,15 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 104,
@@ -7249,7 +8639,14 @@ window.EXAMS = [
           "B",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 105,
@@ -7281,7 +8678,15 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 106,
@@ -7312,7 +8717,14 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B",
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 107,
@@ -7343,7 +8755,14 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 108,
@@ -7375,7 +8794,15 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 109,
@@ -7405,7 +8832,13 @@ window.EXAMS = [
           "A",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 110,
@@ -7435,7 +8868,13 @@ window.EXAMS = [
           "A",
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 111,
@@ -7466,7 +8905,14 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B",
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 112,
@@ -7492,9 +8938,14 @@ window.EXAMS = [
           "C"
         ],
         "explanation": "",
-        "reviewNote": "待核对，暂不判对错、不计分。本题位于多选区，却只有3个选项和单个参考答案C，需确认是否漏录选项或错标题型；不能据此擅补答案。",
-        "reviewStatus": "pending",
-        "reviewSources": []
+        "reviewNote": "原件已核对：本题位于多选区，但确实只有A、B、C三个选项，仅C标蓝；网站未漏录D，也不补造选项。本题按原卷标记C评分，可只选一项。",
+        "reviewStatus": "source_resolved",
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 113,
@@ -7524,7 +8975,13 @@ window.EXAMS = [
           "A",
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 114,
@@ -7555,7 +9012,14 @@ window.EXAMS = [
           "B",
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 115,
@@ -7585,7 +9049,13 @@ window.EXAMS = [
           "B",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 116,
@@ -7615,7 +9085,13 @@ window.EXAMS = [
           "B",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 117,
@@ -7645,7 +9121,13 @@ window.EXAMS = [
           "A",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 118,
@@ -7677,7 +9159,15 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 119,
@@ -7708,7 +9198,14 @@ window.EXAMS = [
           "B",
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 120,
@@ -7738,7 +9235,13 @@ window.EXAMS = [
           "A",
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 121,
@@ -7768,7 +9271,13 @@ window.EXAMS = [
           "A",
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 122,
@@ -7798,7 +9307,13 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 123,
@@ -7829,7 +9344,14 @@ window.EXAMS = [
           "B",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "B",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 124,
@@ -7859,7 +9381,13 @@ window.EXAMS = [
           "A",
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A",
+          "C"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 125,
@@ -7892,7 +9420,37 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "corrected",
         "reviewNote": "已修订。选项A“精神活动部协调”更正为“精神活动不协调”，答案不变。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "C",
+          "D"
+        ],
+        "sourceMethod": "blue-option-shading",
+        "sourceOriginal": {
+          "stem": "意志缺乏的临床症状包括（　　）。",
+          "options": [
+            {
+              "key": "A",
+              "text": "精神活动部协调"
+            },
+            {
+              "key": "B",
+              "text": "自知力不完整"
+            },
+            {
+              "key": "C",
+              "text": "缺乏应有的主动性"
+            },
+            {
+              "key": "D",
+              "text": "生活极端懒散"
+            }
+          ],
+          "differences": [
+            "option_A"
+          ]
+        }
       },
       {
         "number": 126,
@@ -7913,7 +9471,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 127,
@@ -7934,7 +9497,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 128,
@@ -7955,7 +9523,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 129,
@@ -7976,7 +9549,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 130,
@@ -7997,7 +9575,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 131,
@@ -8018,7 +9601,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 132,
@@ -8039,7 +9627,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 133,
@@ -8060,7 +9653,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 134,
@@ -8081,7 +9679,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 135,
@@ -8102,7 +9705,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 136,
@@ -8123,7 +9731,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 137,
@@ -8147,7 +9760,28 @@ window.EXAMS = [
         "explanation": "",
         "reviewStatus": "corrected",
         "reviewNote": "已修订。题干末尾缺少“阶段”，补全表述，答案不变。",
-        "reviewSources": []
+        "reviewSources": [],
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading",
+        "sourceOriginal": {
+          "stem": "根据心理能量所指向的身体部位，弗洛伊德把心理发展分为5个。",
+          "options": [
+            {
+              "key": "A",
+              "text": "正确"
+            },
+            {
+              "key": "B",
+              "text": "错误"
+            }
+          ],
+          "differences": [
+            "stem"
+          ]
+        }
       },
       {
         "number": 138,
@@ -8168,7 +9802,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 139,
@@ -8189,7 +9828,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 140,
@@ -8210,7 +9854,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 141,
@@ -8231,7 +9880,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 142,
@@ -8252,7 +9906,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 143,
@@ -8273,7 +9932,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 144,
@@ -8294,7 +9958,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 145,
@@ -8315,7 +9984,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 146,
@@ -8336,7 +10010,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "A"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 147,
@@ -8357,7 +10036,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 148,
@@ -8378,7 +10062,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 149,
@@ -8399,7 +10088,12 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       },
       {
         "number": 150,
@@ -8420,11 +10114,24 @@ window.EXAMS = [
         "answer": [
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "sourceChecked": true,
+        "sourceAnswer": [
+          "B"
+        ],
+        "sourceMethod": "blue-option-shading"
       }
     ],
     "hasAnswers": true,
-    "answerCount": 150
+    "answerCount": 150,
+    "sourceVerification": {
+      "date": "2026-12-08",
+      "questionCount": 150,
+      "answerCount": 150,
+      "answerMethod": "蓝色选项字母底纹（3670FF）",
+      "scope": "正文、选项及蓝色底纹答案标记逐题核对；不等于知识正确性认证",
+      "sha256": "c4bfb8078ad0bd11ec1dc2717f0d46061b3bef9af530dd808cf3a3acc83400f6"
+    }
   },
   {
     "id": "counseling-1",

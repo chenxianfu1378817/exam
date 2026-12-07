@@ -100,12 +100,13 @@
 
   function formatSourceNote(q, showDetails) {
     if (!q.sourceChecked || !showDetails) return "";
+    const sourceMethod = q.sourceMethod === "blue-option-shading" ? "答案蓝色底纹标记" : "参考答案表";
     if (!q.sourceOriginal && equalAnswer(q.answer, q.sourceAnswer)) {
-      return `<p class="sub">已与原卷正文、选项及参考答案表核对。${isPending(q) ? "原卷同样存在该内容疑点，仍需指定教材或命题方确认。" : ""}</p>`;
+      return `<p class="sub">已与原卷正文、选项及${sourceMethod}核对。${isPending(q) ? "原卷同样存在该内容疑点，仍需指定教材或命题方确认。" : ""}</p>`;
     }
     const original = q.sourceOriginal;
     const sourceQuestion = original ? { ...q, options: original.options } : q;
-    return `<div class="feedback"><strong>原卷参考答案：</strong>${escapeHtml(formatAnswer(sourceQuestion, q.sourceAnswer))}<p class="sub">本站已标明修订内容；原卷参考答案与本站修订答案分别保留。</p>${original ? `<details><summary>查看原卷题干与选项</summary><div class="context">${escapeHtml(original.stem)}${original.options.map(opt => `<br>${escapeHtml(opt.key)}. ${escapeHtml(opt.text)}`).join("")}</div></details>` : ""}</div>`;
+    return `<div class="feedback"><strong>${q.sourceMethod === "blue-option-shading" ? "原卷蓝色标记答案" : "原卷参考答案"}：</strong>${escapeHtml(formatAnswer(sourceQuestion, q.sourceAnswer))}<p class="sub">本站已标明修订内容；原卷参考答案与本站修订答案分别保留。</p>${original ? `<details><summary>查看原卷题干与选项</summary><div class="context">${escapeHtml(original.stem)}${original.options.map(opt => `<br>${escapeHtml(opt.key)}. ${escapeHtml(opt.text)}`).join("")}</div></details>` : ""}</div>`;
   }
 
   function renderHome() {

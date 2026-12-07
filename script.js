@@ -1,6 +1,7 @@
 (function () {
   const app = document.getElementById("app");
   const exams = window.EXAMS || [];
+  const escapeHtml = value => String(value ?? "").replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[char]));
   const storeKey = (id, mode) => `exam-progress:${id}:${mode}`;
   let state = null;
 
@@ -59,7 +60,7 @@
 
   function sectionLabel(q) {
     if (q.type === "judge") return "判断题";
-    if (q.type === "multiple") return "多选题";
+    if (q.type === "multiple") return (q.section || "").includes("不定项") ? "不定项选择题" : "多选题";
     return "单选题";
   }
 
@@ -85,12 +86,12 @@
 
   function formatCorrectAnswer(q) {
     if (!q.answer.length) return "原文件未提供";
-    return `<span class="answer-correct">${formatAnswer(q, q.answer)}</span>`;
+    return `<span class="answer-correct">${escapeHtml(formatAnswer(q, q.answer))}</span>`;
   }
 
   function renderHome() {
     state = null;
-    app.innerHTML = `<div class="topbar"><h1 class="title">心理咨询师四级题库</h1><p class="sub">选择试卷后进入逐题答题。练习模式即时看答案；考试模式交卷后评分和回顾错题。</p></div><section class="home-grid"></section>`;
+    app.innerHTML = `<div class="topbar"><h1 class="title">心理咨询师四级题库</h1><p class="sub">选择试卷后进入逐题答题。练习模式单选即看答案，多选确认后看答案；考试模式交卷后评分和回顾错题。</p></div><section class="home-grid"></section>`;
     const grid = app.querySelector(".home-grid");
     exams.forEach(exam => {
       const savedPractice = load(exam, "practice");
@@ -98,7 +99,7 @@
       const card = document.createElement("article");
       card.className = "exam-card";
       card.innerHTML = `
-        <h2>${exam.title}</h2>
+        <h2>${escapeHtml(exam.title)}</h2>
         <div class="meta">
           <span class="pill">${exam.questions.length} 题</span>
           <span class="pill">${exam.answerCount ? "可自动评分" : "原文件未提供答案"}</span>
@@ -115,17 +116,28 @@
 
   function startExam(exam, mode) {
     const old = load(exam, mode) || {};
+    const answers = {};
+    const confirmed = {};
+    exam.questions.forEach(q => {
+      const keys = optionsFor(q).map(opt => opt.key);
+      const saved = old.answers?.[q.number];
+      if (!Array.isArray(saved)) return;
+      const valid = [...new Set(saved.filter(key => keys.includes(key)))];
+      if (valid.length) answers[q.number] = q.type === "multiple" ? valid : valid.slice(0, 1);
+      if (valid.length && old.confirmed?.[q.number] === true) confirmed[q.number] = true;
+    });
     state = {
       exam,
       mode,
-      index: old.index || 0,
-      answers: old.answers || {},
-      confirmed: old.confirmed || {},
-      startAt: old.startAt || Date.now(),
+      index: Number.isInteger(old.index) ? Math.max(0, Math.min(exam.questions.length - 1, old.index)) : 0,
+      answers,
+      confirmed,
+      startAt: Number.isFinite(old.startAt) && old.startAt > 0 ? old.startAt : Date.now(),
       submitted: old.submitted || false,
-      duration: old.duration || 0,
+      duration: Number.isFinite(old.duration) ? Math.max(0, old.duration) : 0,
     };
-    renderQuiz();
+    if (state.submitted) renderResult();
+    else renderQuiz();
   }
 
   function elapsed() {
@@ -145,20 +157,21 @@
     app.innerHTML = `
       <div class="topbar">
         <div class="row"><button class="btn ghost" id="back">返回</button><strong id="timer">${fmtTime(elapsed())}</strong></div>
-        <p class="sub">${state.exam.title}</p>
+        <p class="sub">${escapeHtml(state.exam.title)}</p>
         <div class="status"><span>${state.mode === "practice" ? "练习模式" : "考试模式"}</span><span>第 ${state.index + 1} / ${state.exam.questions.length} 题</span><span>已答 ${answered}</span></div>
         <div class="progress"><span style="width:${(answered / state.exam.questions.length) * 100}%"></span></div>
       </div>
       <section class="quiz-shell">
         <article class="panel">
-          ${q.context ? `<div class="context">${q.context}</div>` : ""}
-          <div class="status"><span>${sectionLabel(q)}</span><span>${q.type === "multiple" ? "可多选" : "选一项"}</span></div>
-          <div class="question-title">${q.number}. ${q.stem}</div>
+          ${q.context ? `<div class="context">${escapeHtml(q.context)}</div>` : ""}
+          <div class="status"><span>${sectionLabel(q)}</span><span>${q.type === "multiple" ? ((q.section || "").includes("不定项") ? "可选一项或多项" : "可多选") : "选一项"}</span></div>
+          <div class="question-title">${q.number}. ${escapeHtml(q.stem)}</div>
           <div class="options"></div>
           ${isPractice && isMultiple && q.answer.length ? `<div class="actions"><button class="btn primary" id="confirmAnswer" ${selected.length ? "" : "disabled"}>确认答案</button><span class="sub">选完所有选项后，再确认答案；可再次点击取消勾选。</span></div>` : ""}
           <div class="feedback ${canReveal ? (answeredCorrect ? "ok" : "bad") : "hidden"}">
-            ${canReveal ? `${answeredCorrect ? "回答正确" : "回答错误"}。正确答案：${formatCorrectAnswer(q)}${q.explanation ? "。解析：" + q.explanation : "。原文未提供解析。"}` : ""}
+            ${canReveal ? `${answeredCorrect ? "回答正确" : "回答错误"}。正确答案：${formatCorrectAnswer(q)}${q.explanation ? "。解析：" + escapeHtml(q.explanation) : "。原文未提供解析。"}` : ""}
           </div>
+          ${q.reviewNote ? `<div class="feedback">${escapeHtml(q.reviewNote)}</div>` : ""}
           ${!q.answer.length ? '<div class="feedback">这道题在原 Word 文件中没有提供答案，网站只保存作答记录。</div>' : ""}
         </article>
         <article class="panel">
@@ -184,7 +197,7 @@
       const btn = document.createElement("button");
       btn.className = `option ${chosen ? "selected" : ""} ${good ? "correct" : ""} ${bad ? "wrong" : ""}`;
       btn.setAttribute("aria-pressed", String(chosen));
-      btn.innerHTML = `<span class="key">${opt.key}</span><span>${opt.text}</span>`;
+      btn.innerHTML = `<span class="key">${escapeHtml(opt.key)}</span><span>${escapeHtml(opt.text)}</span>`;
       btn.addEventListener("click", () => choose(q, opt.key));
       opts.appendChild(btn);
     });
@@ -236,8 +249,8 @@
   }
 
   function submit() {
-    state.submitted = true;
     state.duration = elapsed();
+    state.submitted = true;
     save();
     renderResult();
   }
@@ -248,11 +261,18 @@
     const correct = scorable.filter(q => equalAnswer(state.answers[q.number] || [], q.answer)).length;
     const wrong = scorable.filter(q => (state.answers[q.number] || []).length && !equalAnswer(state.answers[q.number] || [], q.answer));
     const unanswered = qs.filter(q => !(state.answers[q.number] || []).length);
+    const weights = scorable.map(q => {
+      const match = (q.section || "").match(/每题\s*([0-9]+(?:\.[0-9]+)?)\s*分/);
+      return match ? Number(match[1]) : null;
+    });
+    const weighted = weights.length > 0 && weights.every(weight => weight !== null);
+    const score = weighted ? Math.round(scorable.reduce((sum, q, i) => sum + (equalAnswer(state.answers[q.number] || [], q.answer) ? weights[i] : 0), 0) * 100) / 100 : (scorable.length ? Math.round(correct / scorable.length * 100) : null);
+    const totalScore = Math.round(weights.reduce((sum, weight) => sum + (weight || 0), 0) * 100) / 100;
     app.innerHTML = `
-      <div class="topbar"><button class="btn ghost" id="home">返回首页</button><h1 class="title">交卷结果</h1><p class="sub">${state.exam.title}</p></div>
+      <div class="topbar"><button class="btn ghost" id="home">返回首页</button><h1 class="title">交卷结果</h1><p class="sub">${escapeHtml(state.exam.title)}</p></div>
       <section class="panel">
-        <div class="result-score">${scorable.length ? Math.round((correct / scorable.length) * 100) : "--"} 分</div>
-        <div class="status"><span>用时 ${fmtTime(state.duration)}</span><span>正确 ${correct}</span><span>可评分 ${scorable.length}</span><span>未答 ${unanswered.length}</span></div>
+        <div class="result-score">${score === null ? "--" : score}${weighted ? " 分" : "% 正确率"}</div>
+        <div class="status">${weighted ? `<span>满分 ${totalScore} 分</span>` : ""}<span>用时 ${fmtTime(state.duration)}</span><span>正确 ${correct}</span><span>可评分 ${scorable.length}</span><span>未答 ${unanswered.length}</span></div>
       </section>
       <section class="panel">
         <div class="row"><strong>错题回顾</strong><button class="btn" id="again">继续答题</button></div>
@@ -261,17 +281,22 @@
     const list = app.querySelector(".review-list");
     const review = wrong.length ? wrong : (scorable.length ? [] : qs.filter(q => (state.answers[q.number] || []).length));
     if (!review.length) {
-      list.innerHTML = `<div class="feedback">${scorable.length ? "没有错题。" : "这套原文件未提供答案，无法生成错题判定。"}</div>`;
+      list.innerHTML = `<div class="feedback">${scorable.length ? (unanswered.length ? "已作答题目没有错题，仍有未答题。" : "没有错题。") : "这套原文件未提供答案，无法生成错题判定。"}</div>`;
     } else {
       review.forEach(q => {
         const item = document.createElement("div");
         item.className = "review-item";
-        item.innerHTML = `<strong>${q.number}. ${q.stem}</strong><br>你的答案：${formatAnswer(q, state.answers[q.number] || [])}<br>正确答案：${formatCorrectAnswer(q)}${q.explanation ? "<br>解析：" + q.explanation : ""}`;
+        item.innerHTML = `<strong>${q.number}. ${escapeHtml(q.stem)}</strong><br>你的答案：${escapeHtml(formatAnswer(q, state.answers[q.number] || []))}<br>正确答案：${formatCorrectAnswer(q)}${q.explanation ? "<br>解析：" + escapeHtml(q.explanation) : ""}`;
         list.appendChild(item);
       });
     }
     app.querySelector("#home").onclick = renderHome;
-    app.querySelector("#again").onclick = renderQuiz;
+    app.querySelector("#again").onclick = () => {
+      state.startAt = Date.now() - (state.duration || 0) * 1000;
+      state.submitted = false;
+      save();
+      renderQuiz();
+    };
   }
 
   setInterval(() => {

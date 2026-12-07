@@ -4,6 +4,8 @@
   const escapeHtml = value => String(value ?? "").replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[char]));
   const storeKey = (id, mode) => `exam-progress:${id}:${mode}`;
   let state = null;
+  const isPending = q => q.reviewStatus === "pending";
+  const isScorable = q => q.answer.length > 0 && !isPending(q);
 
   function save() {
     if (!state) return;
@@ -86,7 +88,14 @@
 
   function formatCorrectAnswer(q) {
     if (!q.answer.length) return "原文件未提供";
-    return `<span class="answer-correct">${escapeHtml(formatAnswer(q, q.answer))}</span>`;
+    return `<span class="${isPending(q) ? "answer-reference" : "answer-correct"}">${escapeHtml(formatAnswer(q, q.answer))}</span>`;
+  }
+
+  function formatReviewNote(q, showDetails) {
+    if (!q.reviewNote) return "";
+    if (!showDetails) return isPending(q) ? '<div class="feedback">本题题意或参考答案待核对，暂不判对错、不计分；原作答记录仍保留。</div>' : "";
+    const links = (q.reviewSources || []).map((url, i) => ` <a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">核对来源${i + 1}</a>`).join("");
+    return `<div class="feedback">${escapeHtml(q.reviewNote)}${links}</div>`;
   }
 
   function renderHome() {
@@ -102,7 +111,8 @@
         <h2>${escapeHtml(exam.title)}</h2>
         <div class="meta">
           <span class="pill">${exam.questions.length} 题</span>
-          <span class="pill">${exam.answerCount ? "可自动评分" : "原文件未提供答案"}</span>
+          <span class="pill">${exam.questions.filter(isScorable).length} 题可评分</span>
+          ${exam.questions.some(isPending) ? `<span class="pill">${exam.questions.filter(isPending).length} 题答案待核对</span>` : ""}
           ${savedPractice || savedExam ? '<span class="pill">有本机进度</span>' : ""}
         </div>
         <div class="actions">
@@ -154,6 +164,7 @@
     const isMultiple = q.type === "multiple";
     const canReveal = isPractice && selected.length && q.answer.length && (!isMultiple || state.confirmed[q.number]);
     const answeredCorrect = equalAnswer(selected, q.answer);
+    const pending = isPending(q);
     app.innerHTML = `
       <div class="topbar">
         <div class="row"><button class="btn ghost" id="back">返回</button><strong id="timer">${fmtTime(elapsed())}</strong></div>
@@ -164,19 +175,19 @@
       <section class="quiz-shell">
         <article class="panel">
           ${q.context ? `<div class="context">${escapeHtml(q.context)}</div>` : ""}
-          <div class="status"><span>${sectionLabel(q)}</span><span>${q.type === "multiple" ? ((q.section || "").includes("不定项") ? "可选一项或多项" : "可多选") : "选一项"}</span></div>
+          <div class="status">${pending ? "<span>待核对 · 暂不计分</span>" : ""}<span>${sectionLabel(q)}</span><span>${q.type === "multiple" ? ((q.section || "").includes("不定项") ? "可选一项或多项" : "可多选") : "选一项"}</span></div>
           <div class="question-title">${q.number}. ${escapeHtml(q.stem)}</div>
           <div class="options"></div>
           ${isPractice && isMultiple && q.answer.length ? `<div class="actions"><button class="btn primary" id="confirmAnswer" ${selected.length ? "" : "disabled"}>确认答案</button><span class="sub">选完所有选项后，再确认答案；可再次点击取消勾选。</span></div>` : ""}
-          <div class="feedback ${canReveal ? (answeredCorrect ? "ok" : "bad") : "hidden"}">
-            ${canReveal ? `${answeredCorrect ? "回答正确" : "回答错误"}。正确答案：${formatCorrectAnswer(q)}${q.explanation ? "。解析：" + escapeHtml(q.explanation) : "。原文未提供解析。"}` : ""}
+          <div class="feedback ${canReveal ? (pending ? "" : (answeredCorrect ? "ok" : "bad")) : "hidden"}">
+            ${canReveal ? (pending ? `原题库参考答案（待核对，不判对错）：${formatCorrectAnswer(q)}` : `${answeredCorrect ? "回答正确" : "回答错误"}。正确答案：${formatCorrectAnswer(q)}${q.explanation ? "。解析：" + escapeHtml(q.explanation) : "。原文未提供解析。"}`) : ""}
           </div>
-          ${q.reviewNote ? `<div class="feedback">${escapeHtml(q.reviewNote)}</div>` : ""}
+          ${formatReviewNote(q, canReveal)}
           ${!q.answer.length ? '<div class="feedback">这道题在原 Word 文件中没有提供答案，网站只保存作答记录。</div>' : ""}
         </article>
         <article class="panel">
           <div class="row"><strong>题号导航</strong><button class="btn ghost" id="toggleSheet">展开</button></div>
-          <p class="sub">当前第 ${state.index + 1} 题，已答 ${answered} 题。需要跳题时再展开题号。</p>
+          <p class="sub">当前第 ${state.index + 1} 题，已答 ${answered} 题。需要跳题时再展开题号；带 * 的题答案待核对，暂不计分。</p>
           <div class="sheet hidden" id="sheet"></div>
         </article>
         <article class="panel">
@@ -192,8 +203,8 @@
     const opts = app.querySelector(".options");
     optionsFor(q).forEach(opt => {
       const chosen = selected.includes(opt.key);
-      const good = canReveal && q.answer.includes(opt.key);
-      const bad = canReveal && chosen && !q.answer.includes(opt.key);
+      const good = canReveal && !pending && q.answer.includes(opt.key);
+      const bad = canReveal && !pending && chosen && !q.answer.includes(opt.key);
       const btn = document.createElement("button");
       btn.className = `option ${chosen ? "selected" : ""} ${good ? "correct" : ""} ${bad ? "wrong" : ""}`;
       btn.setAttribute("aria-pressed", String(chosen));
@@ -211,7 +222,8 @@
     state.exam.questions.forEach((item, i) => {
       const btn = document.createElement("button");
       btn.className = `qnum ${state.answers[item.number]?.length ? "done" : ""} ${i === state.index ? "current" : ""}`;
-      btn.textContent = item.number;
+      btn.textContent = item.number + (isPending(item) ? "*" : "");
+      if (isPending(item)) btn.title = "参考答案待核对，暂不计分";
       btn.addEventListener("click", () => { state.index = i; save(); renderQuiz(); });
       sheet.appendChild(btn);
     });
@@ -257,7 +269,8 @@
 
   function renderResult() {
     const qs = state.exam.questions;
-    const scorable = qs.filter(q => q.answer.length);
+    const scorable = qs.filter(isScorable);
+    const pendingCount = qs.filter(isPending).length;
     const correct = scorable.filter(q => equalAnswer(state.answers[q.number] || [], q.answer)).length;
     const wrong = scorable.filter(q => (state.answers[q.number] || []).length && !equalAnswer(state.answers[q.number] || [], q.answer));
     const unanswered = qs.filter(q => !(state.answers[q.number] || []).length);
@@ -272,7 +285,8 @@
       <div class="topbar"><button class="btn ghost" id="home">返回首页</button><h1 class="title">交卷结果</h1><p class="sub">${escapeHtml(state.exam.title)}</p></div>
       <section class="panel">
         <div class="result-score">${score === null ? "--" : score}${weighted ? " 分" : "% 正确率"}</div>
-        <div class="status">${weighted ? `<span>满分 ${totalScore} 分</span>` : ""}<span>用时 ${fmtTime(state.duration)}</span><span>正确 ${correct}</span><span>可评分 ${scorable.length}</span><span>未答 ${unanswered.length}</span></div>
+        <div class="status">${weighted ? `<span>可评分满分 ${totalScore} 分</span>` : ""}<span>用时 ${fmtTime(state.duration)}</span><span>正确 ${correct}</span><span>可评分 ${scorable.length}</span><span>未答 ${unanswered.length}</span><span>待核对 ${pendingCount}</span></div>
+        ${pendingCount ? `<p class="sub">${pendingCount} 道题的题意或参考答案待核对，暂不参与判错和计分；原作答记录仍保留。</p>` : ""}
       </section>
       <section class="panel">
         <div class="row"><strong>错题回顾</strong><button class="btn" id="again">继续答题</button></div>
@@ -281,12 +295,12 @@
     const list = app.querySelector(".review-list");
     const review = wrong.length ? wrong : (scorable.length ? [] : qs.filter(q => (state.answers[q.number] || []).length));
     if (!review.length) {
-      list.innerHTML = `<div class="feedback">${scorable.length ? (unanswered.length ? "已作答题目没有错题，仍有未答题。" : "没有错题。") : "这套原文件未提供答案，无法生成错题判定。"}</div>`;
+      list.innerHTML = `<div class="feedback">${scorable.length ? (unanswered.length ? "已作答题目没有错题，仍有未答题。" : "没有错题。") : (pendingCount ? "本卷参考答案待核对，暂不生成对错判定。" : "这套原文件未提供答案，无法生成错题判定。")}</div>`;
     } else {
       review.forEach(q => {
         const item = document.createElement("div");
         item.className = "review-item";
-        item.innerHTML = `<strong>${q.number}. ${escapeHtml(q.stem)}</strong><br>你的答案：${escapeHtml(formatAnswer(q, state.answers[q.number] || []))}<br>正确答案：${formatCorrectAnswer(q)}${q.explanation ? "<br>解析：" + escapeHtml(q.explanation) : ""}`;
+        item.innerHTML = `<strong>${q.number}. ${escapeHtml(q.stem)}</strong><br>你的答案：${escapeHtml(formatAnswer(q, state.answers[q.number] || []))}<br>正确答案：${formatCorrectAnswer(q)}${q.explanation ? "<br>解析：" + escapeHtml(q.explanation) : ""}${formatReviewNote(q, true)}`;
         list.appendChild(item);
       });
     }

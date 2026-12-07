@@ -3075,7 +3075,7 @@ window.EXAMS = [
           },
           {
             "key": "C",
-            "text": "安全需要量"
+            "text": "安全需要"
           },
           {
             "key": "D",
@@ -3086,7 +3086,10 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "corrected",
+        "reviewNote": "已修订。选项C的“安全需要量”更正为“安全需要”。",
+        "reviewSources": []
       },
       {
         "number": 107,
@@ -3209,7 +3212,10 @@ window.EXAMS = [
           "A",
           "B"
         ],
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。选项C“敢于尝试”和D“严于律己”与提问方式不是同一类别，疑似原题选项错配，需核对Word；原答案AB暂保留。",
+        "reviewSources": []
       },
       {
         "number": 111,
@@ -3862,7 +3868,12 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "conditional_note",
+        "reviewNote": "适用条件提示。转介中介绍情况仍需遵守知情同意、保密及最小必要原则。",
+        "reviewSources": [
+          "https://journal.psych.ac.cn/xlxb/article/2018/0439-755X/0439-755X-50-11-1314.shtml"
+        ]
       },
       {
         "number": 135,
@@ -3911,7 +3922,7 @@ window.EXAMS = [
         "section": "三、判断题",
         "type": "judge",
         "context": "",
-        "stem": "根据心理能量所指向的身体部位，弗洛伊德把心理发展分为5个。",
+        "stem": "根据心理能量所指向的身体部位，弗洛伊德把心理发展分为5个阶段。",
         "options": [
           {
             "key": "A",
@@ -3925,7 +3936,10 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "corrected",
+        "reviewNote": "已修订。题干末尾缺少“阶段”，补全表述，答案不变。",
+        "reviewSources": []
       },
       {
         "number": 138,
@@ -6857,7 +6871,7 @@ window.EXAMS = [
         "options": [
           {
             "key": "A",
-            "text": "婴儿期限"
+            "text": "婴儿期"
           },
           {
             "key": "B",
@@ -6875,7 +6889,10 @@ window.EXAMS = [
         "answer": [
           "C"
         ],
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "corrected",
+        "reviewNote": "已修订。选项A“婴儿期限”更正为“婴儿期”。",
+        "reviewSources": []
       },
       {
         "number": 93,
@@ -7475,7 +7492,9 @@ window.EXAMS = [
           "C"
         ],
         "explanation": "",
-        "reviewNote": "本题的题型与参考答案数量存在疑点，尚待核对原始 Word；当前判定仅供参考。"
+        "reviewNote": "待核对，暂不判对错、不计分。本题位于多选区，却只有3个选项和单个参考答案C，需确认是否漏录选项或错标题型；不能据此擅补答案。",
+        "reviewStatus": "pending",
+        "reviewSources": []
       },
       {
         "number": 113,
@@ -7851,7 +7870,7 @@ window.EXAMS = [
         "options": [
           {
             "key": "A",
-            "text": "精神活动部协调"
+            "text": "精神活动不协调"
           },
           {
             "key": "B",
@@ -7870,7 +7889,10 @@ window.EXAMS = [
           "C",
           "D"
         ],
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "corrected",
+        "reviewNote": "已修订。选项A“精神活动部协调”更正为“精神活动不协调”，答案不变。",
+        "reviewSources": []
       },
       {
         "number": 126,
@@ -8108,7 +8130,7 @@ window.EXAMS = [
         "section": "三、判断题",
         "type": "judge",
         "context": "",
-        "stem": "根据心理能量所指向的身体部位，弗洛伊德把心理发展分为5个。",
+        "stem": "根据心理能量所指向的身体部位，弗洛伊德把心理发展分为5个阶段。",
         "options": [
           {
             "key": "A",
@@ -8122,7 +8144,10 @@ window.EXAMS = [
         "answer": [
           "A"
         ],
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "corrected",
+        "reviewNote": "已修订。题干末尾缺少“阶段”，补全表述，答案不变。",
+        "reviewSources": []
       },
       {
         "number": 138,
@@ -9796,7 +9821,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。运动建议未说明年龄、强度、目的及指南版本，不能把每周3次、每次20分钟当作通用的充分推荐量，需核对指定教材。",
+        "reviewSources": [
+          "https://iris.who.int/bitstream/handle/10665/336656/9789240015128-eng.pdf"
+        ]
       },
       {
         "number": 49,
@@ -10115,7 +10145,10 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。外控与情绪导向、回避应对可能相关；题目未限定所采用的理论分类或研究，B与C的唯一性不足，需核对教材。",
+        "reviewSources": []
       },
       {
         "number": 60,
@@ -10782,7 +10815,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。心理危机持续时间在资料中有4—6周与6—8周等不同表述，题干未指定来源，不能唯一确定B或C。",
+        "reviewSources": [
+          "https://rsc.glut.edu.cn/__local/2/82/AE/35A743B82567501C4AC2BC6E806_91AF2534_F6581.pdf?e=.pdf",
+          "https://www.sss.tsinghua.edu.cn/info/1074/2005.htm"
+        ]
       },
       {
         "number": 83,
@@ -10869,7 +10908,10 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。危机初步处理的第二步取决于具体模型；六步法与“先建立信任”的教学流程排序不同，需注明所用模型。",
+        "reviewSources": []
       },
       {
         "number": 86,
@@ -11072,7 +11114,10 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。C声称观察法可避免咨询师个人偏见，表述过强；A、B、D都是局限，本单选题缺少明确无误的优势选项。",
+        "reviewSources": []
       },
       {
         "number": 93,
@@ -12261,7 +12306,12 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "conditional_note",
+        "reviewNote": "适用条件提示。涉及自伤或自杀时应评估危险程度；保密例外不等于无条件披露全部资料，应结合严重危险、适用规定和最小必要原则。",
+        "reviewSources": [
+          "https://journal.psych.ac.cn/xlxb/article/2018/0439-755X/0439-755X-50-11-1314.shtml"
+        ]
       },
       {
         "number": 134,
@@ -12526,7 +12576,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。结构式、半结构式和非结构式均用于访谈；当前只选AB却排除半结构式C，需确认教材是否采用特定二分法。",
+        "reviewSources": [
+          "https://iris.who.int/bitstream/handle/10665/43631/9789241547154_eng.pdf"
+        ]
       },
       {
         "number": 143,
@@ -13994,7 +14049,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。题干问幼儿期“可能”的问题，发育迟缓并不限于婴儿期，排除C缺少依据；年龄分类与诊断分类混用。",
+        "reviewSources": [
+          "https://www.asha.org/policy/TR2007-00307/"
+        ]
       },
       {
         "number": 190,
@@ -14244,7 +14304,12 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "conditional_note",
+        "reviewNote": "适用条件提示。涉及自伤或自杀时应评估危险程度；保密例外不等于无条件披露全部资料，应结合严重危险、适用规定和最小必要原则。",
+        "reviewSources": [
+          "https://journal.psych.ac.cn/xlxb/article/2018/0439-755X/0439-755X-50-11-1314.shtml"
+        ]
       },
       {
         "number": 198,
@@ -14549,7 +14614,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。案例有持续低落、睡眠食欲变化及功能受损，仅凭现有信息不能排除抑郁障碍；只以B作唯一参考答案依据不足。",
+        "reviewSources": [
+          "https://www.who.int/news-room/fact-sheets/detail/Depression"
+        ]
       },
       {
         "number": 208,
@@ -14578,7 +14648,10 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。案例未交代当前会谈目的或过程，咨询性、评估性会谈的唯一分类依据不足。",
+        "reviewSources": []
       },
       {
         "number": 209,
@@ -14609,7 +14682,12 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。案例存在需进一步评估的情绪及功能损害；题目问“可以开展”，却排除必要时的精神科转诊D，适用条件不足。",
+        "reviewSources": [
+          "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992810.html"
+        ]
       },
       {
         "number": 210,
@@ -15865,7 +15943,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。表达性艺术可使用写作；“写作日记”是否属于治疗取决于实施方式，不能仅按媒介把B排除，当前题目唯一性不足。",
+        "reviewSources": [
+          "https://www.ieata.org/wp-content/uploads/2024/04/Updated-Logo-IEATA-Glossary-of-Common-Terms.pdf"
+        ]
       },
       {
         "number": 43,
@@ -16271,7 +16354,10 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。外控与情绪导向、回避应对可能相关；题目未限定所采用的理论分类或研究，B与C的唯一性不足，需核对教材。",
+        "reviewSources": []
       },
       {
         "number": 57,
@@ -16735,7 +16821,10 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。“危机发生”与“引发危机的外部事件”在选项中概念重叠；危机事件本是危机的构成要素之一，需核对卡奈尔原定义及选项。",
+        "reviewSources": []
       },
       {
         "number": 73,
@@ -18098,7 +18187,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "conditional_note",
+        "reviewNote": "适用条件提示。月经初潮是青春期及生殖功能发育的重要标志；关于是否纳入广义第二性征，不同教学表述有差别，保留原答案B。",
+        "reviewSources": [
+          "https://www.cma.org.cn/art/2022/7/30/art_4584_46755.html"
+        ]
       },
       {
         "number": 120,
@@ -18737,7 +18831,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。结构式、半结构式和非结构式均用于访谈；当前只选AB却排除半结构式C，需确认教材是否采用特定二分法。",
+        "reviewSources": [
+          "https://iris.who.int/bitstream/handle/10665/43631/9789241547154_eng.pdf"
+        ]
       },
       {
         "number": 142,
@@ -18988,7 +19087,12 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。经事先约定并获同意的结束后回访可以是恰当安排；排除D需要额外条件，题干未作说明。",
+        "reviewSources": [
+          "https://journal.psych.ac.cn/xlxb/article/2018/0439-755X/0439-755X-50-11-1314.shtml"
+        ]
       },
       {
         "number": 150,
@@ -19143,7 +19247,10 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。鼓励、内容反映、情感反映通常归入倾听/参与性技术，“表达技术”一词可能采用了不同分类，需核对指定教材。",
+        "reviewSources": []
       },
       {
         "number": 155,
@@ -19157,7 +19264,7 @@ window.EXAMS = [
           },
           {
             "key": "B",
-            "text": "促使来访者理解被理解"
+            "text": "让来访者感到被理解"
           },
           {
             "key": "C",
@@ -19175,7 +19282,10 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "corrected",
+        "reviewNote": "已修订。选项B“理解被理解”更正为“感到被理解”，保留原答案。",
+        "reviewSources": []
       },
       {
         "number": 156,
@@ -19865,7 +19975,10 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "conditional_note",
+        "reviewNote": "适用条件提示。引导感受与经历通常优先开放式提问；评估具体危险时也可能需要直接、封闭式问题，不能把“不宜”理解为一律禁用。",
+        "reviewSources": []
       },
       {
         "number": 178,
@@ -20429,7 +20542,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。伦理决策中识别机构利益与优先追求机构利益不是一回事；“需考虑”过宽，不能仅凭机构利益字样排除C，需核对题意。",
+        "reviewSources": [
+          "https://journal.psych.ac.cn/xlxb/article/2018/0439-755X/0439-755X-50-11-1314.shtml"
+        ]
       },
       {
         "number": 196,
@@ -20615,7 +20733,12 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。案例反复担心得病并反复洗手，提示需评估强迫观念C；当前答案ABD直接排除C不够稳妥，需核对原案例及答案表。",
+        "reviewSources": [
+          "https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/symptoms/"
+        ]
       },
       {
         "number": 202,
@@ -20705,7 +20828,10 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。题干限定“情绪症状”，选项却混入头痛及含义不明的“强迫”；病例又明确存在强迫洗手，现有AD无法清晰对应题意。",
+        "reviewSources": []
       },
       {
         "number": 205,
@@ -20882,7 +21008,13 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。仅凭可能的强迫症状不能一概排除由具备资质者开展心理测量C；B是否指支持性咨询也未限定，当前仅AD需要原教材解释。",
+        "reviewSources": [
+          "https://journal.psych.ac.cn/xlxb/article/2018/0439-755X/0439-755X-50-11-1314.shtml",
+          "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992810.html"
+        ]
       }
     ],
     "hasAnswers": true,
@@ -21597,7 +21729,7 @@ window.EXAMS = [
         "options": [
           {
             "key": "A",
-            "text": "保存能力和恢复机能"
+            "text": "保存能量和恢复机能"
           },
           {
             "key": "B",
@@ -21616,7 +21748,10 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "corrected",
+        "reviewNote": "已修订。选项A“保存能力”更正为“保存能量”。",
+        "reviewSources": []
       },
       {
         "number": 26,
@@ -22225,7 +22360,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。亲社会行为不必由纯粹利他动机驱动，原题将亲社会行为与利他行为混同；现有选项难给出通用唯一答案。",
+        "reviewSources": [
+          "https://www.apa.org/ed/precollege/topss/lessons/social-psychology.pdf"
+        ]
       },
       {
         "number": 47,
@@ -22660,7 +22800,10 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。观看动画属于符号/象征性示范；“替代观察学习”与替代强化的术语可能混用，需要指定教材定义。",
+        "reviewSources": []
       },
       {
         "number": 62,
@@ -22718,7 +22861,10 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。遗传率是特定样本、环境与测量下的估计量；题目没有交代60%的研究来源，不能作为固定常数确认。",
+        "reviewSources": []
       },
       {
         "number": 64,
@@ -23182,7 +23328,12 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。通常描述三种主要气质类型，也有教材把未归入三型的混合/中间型另计；未说明是否计入中间型，B三种与C四种存在口径歧义。",
+        "reviewSources": [
+          "https://psychiatryonline.org/doi/10.1176/appi.books.9781615377350.lg01"
+        ]
       },
       {
         "number": 80,
@@ -23646,7 +23797,10 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。双相I型对躁狂/混合发作的要求随诊断系统与版本表述不同，需注明采用的标准，不能混用旧混合发作与DSM-5混合特征。",
+        "reviewSources": []
       },
       {
         "number": 96,
@@ -23820,7 +23974,12 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。“人格障碍必须年满18岁”并非所有诊断系统和所有人格障碍的通用规则；反社会型有明确年龄限制，未成年人其他人格障碍可有特定条件。",
+        "reviewSources": [
+          "https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/overview-of-personality-disorders"
+        ]
       },
       {
         "number": 102,
@@ -23878,7 +24037,10 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。人本主义/以人为中心可用于心理治疗，“非治疗性”容易误解，需确认原题是否意指非指令性或非医学取向。",
+        "reviewSources": []
       },
       {
         "number": 104,
@@ -24058,7 +24220,7 @@ window.EXAMS = [
         "number": 110,
         "section": "一、单项选择题（1～150题，共150题。每题只有一个最恰当的答案，请作出选择。每题0.4分，满分60分）",
         "context": "",
-        "stem": "\"B\"代表（ ）。",
+        "stem": "合理情绪疗法的ABC理论中，B代表（ ）。",
         "options": [
           {
             "key": "A",
@@ -24081,7 +24243,10 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "corrected",
+        "reviewNote": "已修订。原题只写“B代表”，依据现有诱发事件/信念/情绪结果/辩驳选项补全ABC理论背景，答案仍为B。",
+        "reviewSources": []
       },
       {
         "number": 111,
@@ -24922,7 +25087,10 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。未指定初步处理流程；建立信任是关系步骤，危险情况下安全应优先，当前“首要任务”缺少适用情境。",
+        "reviewSources": []
       },
       {
         "number": 140,
@@ -25803,7 +25971,12 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。荣格的Self通常译为自性，区别于ego自我；选项C仅写“自我”，无法确认是译名问题还是把ego误当原型。",
+        "reviewSources": [
+          "https://iaap.org/jung-analytical-psychology/short-articles-on-analytical-psychology/the-self-2/"
+        ]
       },
       {
         "number": 169,
@@ -25992,7 +26165,12 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。6月龄视敏度是否接近成人与测量方法及指标有关；新生儿转头定位也有个体差异，需核对教材给出的具体条件。",
+        "reviewSources": [
+          "https://www.aao.org/education/disease-review/typical-atypical-development-of-ocular-alignment-b"
+        ]
       },
       {
         "number": 175,
@@ -26030,7 +26208,7 @@ window.EXAMS = [
         "number": 176,
         "section": "二、多项选择题（151～200题，共50题。每题有两个或两个以上正确答案，请作出选择，多选、少选、错选均不得分。每题0.6分，满分30分）",
         "context": "",
-        "stem": "安斯沃思划分的依恋类型包括（ ）。",
+        "stem": "安斯沃思最初划分的依恋类型包括（ ）。",
         "options": [
           {
             "key": "A",
@@ -26052,11 +26230,16 @@ window.EXAMS = [
         "answer": [
           "A",
           "B",
-          "C",
-          "D"
+          "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "corrected",
+        "reviewNote": "已修订。安斯沃思最初划分安全型、回避型、抗拒/矛盾型；混乱型由Main和Solomon后来补充。答案ABCD更正为ABC，并明确“最初”。",
+        "reviewSources": [
+          "https://aspe.hhs.gov/sites/default/files/migrated_legacy_files//41166/inatrpt.pdf",
+          "https://journals.sagepub.com/doi/10.1177/00030651000480041801"
+        ]
       },
       {
         "number": 177,
@@ -26180,7 +26363,10 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。环性心境障碍常列于双相及相关障碍，不能不注明标准就与双相I、II型作为同级“临床分型”混写。",
+        "reviewSources": []
       },
       {
         "number": 181,
@@ -26519,7 +26705,10 @@ window.EXAMS = [
           "B"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。存在共同咨询师带领和联合会谈等安排，题干未限定基本服务形式，简单按人数排除C、D的范围过宽。",
+        "reviewSources": []
       },
       {
         "number": 192,
@@ -26799,7 +26988,12 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "conditional_note",
+        "reviewNote": "适用条件提示。涉及自伤或自杀时应评估危险程度；保密例外不等于无条件披露全部资料，应结合严重危险、适用规定和最小必要原则。",
+        "reviewSources": [
+          "https://journal.psych.ac.cn/xlxb/article/2018/0439-755X/0439-755X-50-11-1314.shtml"
+        ]
       },
       {
         "number": 201,
@@ -26991,7 +27185,10 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "conditional_note",
+        "reviewNote": "适用条件提示。网络交流可能增加自我暴露，但不保证完全披露，也不代表客观隐私风险较低。",
+        "reviewSources": []
       },
       {
         "number": 217,
@@ -27255,7 +27452,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。与本卷114题接受临床治愈者的表述存在范围冲突；心理咨询不得独立诊疗精神障碍，不等于排除所有康复及支持性服务，题干需限定。",
+        "reviewSources": [
+          "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992810.html"
+        ]
       },
       {
         "number": 239,
@@ -27267,7 +27469,10 @@ window.EXAMS = [
           "B"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。短程心理咨询时长随流派、频次及问题不同，未给教材定义，不能仅凭“3个月左右”稳定判错。",
+        "reviewSources": []
       },
       {
         "number": 240,
@@ -27930,7 +28135,10 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。内隐与外显的区分在于是否依赖有意识提取，不是由材料是否为文字决定；文字启动也可测内隐记忆，当前排除C的依据不足。",
+        "reviewSources": []
       },
       {
         "number": 19,
@@ -28191,7 +28399,10 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。参考答案B解释的是意识经验的连续性，不能直接充当能动性的定义；A、C、D也不是相应定义，本题需重写。",
+        "reviewSources": []
       },
       {
         "number": 28,
@@ -28249,7 +28460,10 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。社会心理学可研究人格特质与社会环境的互动，B并非绝对不在研究范围内；题干应限定主要典型研究领域或学科划分口径。",
+        "reviewSources": []
       },
       {
         "number": 30,
@@ -28574,7 +28788,7 @@ window.EXAMS = [
         "number": 41,
         "section": "一、单项选择题（1～150题，共150题。每题只有一个最恰当的答案，请作出选择。每题0.4分，满分60分）",
         "context": "",
-        "stem": "\"将考试失败归因于\"题目太难\"\"属于（ ）。",
+        "stem": "从内因与外因的维度看，将考试失败归因于“题目太难”属于（ ）。",
         "options": [
           {
             "key": "A",
@@ -28597,7 +28811,10 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "corrected",
+        "reviewNote": "已修订。题干补充“从内因与外因的维度看”，避免外因与稳定性两个维度同时成立造成单选歧义，答案仍为B。",
+        "reviewSources": []
       },
       {
         "number": 42,
@@ -28980,7 +29197,7 @@ window.EXAMS = [
         "number": 55,
         "section": "一、单项选择题（1～150题，共150题。每题只有一个最恰当的答案，请作出选择。每题0.4分，满分60分）",
         "context": "",
-        "stem": "埃里克森认为心理健康的核心是（ ）。",
+        "stem": "阿德勒认为，心理健康的重要指标是（ ）。",
         "options": [
           {
             "key": "A",
@@ -29003,7 +29220,12 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "corrected",
+        "reviewNote": "已修订。社会兴趣属于阿德勒个体心理学，原题误写为埃里克森；更正人物，答案仍为B。",
+        "reviewSources": [
+          "https://dictionary.apa.org/social-interest"
+        ]
       },
       {
         "number": 56,
@@ -29525,7 +29747,12 @@ window.EXAMS = [
           "D"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。8—12个月可表现寻找被遮挡物体，18—24个月涉及更完整的表征与不可见位移；题干“获得”未区分初现与完全形成。",
+        "reviewSources": [
+          "https://ilabs.uw.edu/sites/default/files/09Moore_Meltzoff_Numerical%20Identity_Obj%20Perm.pdf"
+        ]
       },
       {
         "number": 74,
@@ -29786,7 +30013,10 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。社会性微笑的出现有月龄范围和定义差异；当前缺少常见约2月龄的选项，1月龄作为“最早”也需原教材支持。",
+        "reviewSources": []
       },
       {
         "number": 83,
@@ -30018,7 +30248,10 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。仅凭闭眼看到人像，无法区分表象、入睡相关体验与假性幻觉；缺少主观定位、非随意性及现实检验等信息。",
+        "reviewSources": []
       },
       {
         "number": 91,
@@ -30250,7 +30483,10 @@ window.EXAMS = [
           "B"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。躁狂症状不等于满足躁狂发作标准，还需考虑持续时间、严重程度及物质/躯体因素，题干不足以直接作出诊断。",
+        "reviewSources": []
       },
       {
         "number": 99,
@@ -30801,7 +31037,12 @@ window.EXAMS = [
           "A"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。结束咨询既需关注来访者的分离情绪，也需咨询师觉察自身体验；A与B都可能成立，单选题缺少限定。",
+        "reviewSources": [
+          "https://journal.psych.ac.cn/xlxb/article/2018/0439-755X/0439-755X-50-11-1314.shtml"
+        ]
       },
       {
         "number": 118,
@@ -31236,7 +31477,10 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。外控与情绪导向、回避应对可能相关；题目未限定所采用的理论分类或研究，B与C的唯一性不足，需核对教材。",
+        "reviewSources": []
       },
       {
         "number": 133,
@@ -31381,7 +31625,13 @@ window.EXAMS = [
           "C"
         ],
         "type": "single",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。心理危机持续时间在资料中有4—6周与6—8周等不同表述，题干未指定来源，不能唯一确定B或C。",
+        "reviewSources": [
+          "https://rsc.glut.edu.cn/__local/2/82/AE/35A743B82567501C4AC2BC6E806_91AF2534_F6581.pdf?e=.pdf",
+          "https://www.sss.tsinghua.edu.cn/info/1074/2005.htm"
+        ]
       },
       {
         "number": 138,
@@ -31852,7 +32102,12 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。部分星形胶质细胞存在谷氨酸胶质递质传递证据；排除D需限定基础教材的术语与研究范围，不能当作普遍否定。",
+        "reviewSources": [
+          "https://www.nature.com/articles/s41586-023-06502-w"
+        ]
       },
       {
         "number": 154,
@@ -31921,7 +32176,7 @@ window.EXAMS = [
         "number": 156,
         "section": "二、多项选择题（151～200题，共50题。每题有两个或两个以上正确答案，请作出选择，多选、少选、错选均不得分。每题0.6分，满分30分）",
         "context": "",
-        "stem": "关于心境的特点的叙述，正确的包括心境（ ）。",
+        "stem": "关于心境的特点，下列说法正确的有（ ）。",
         "options": [
           {
             "key": "A",
@@ -31945,7 +32200,10 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "corrected",
+        "reviewNote": "已修订。整理重复的题干措辞，保留心境知识点和答案AC。",
+        "reviewSources": []
       },
       {
         "number": 157,
@@ -32728,7 +32986,12 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。DSM-5/ICD-11的喂养和进食障碍含异食症；题干“主要”可能沿用较窄旧分类，需注明标准后再确定是否排除D。",
+        "reviewSources": [
+          "https://www.nhc.gov.cn/yzygj/c100068/202012/b4305ace9e14440792eb76d29602c88a/files/1733998716447_88723.pdf"
+        ]
       },
       {
         "number": 182,
@@ -32759,7 +33022,12 @@ window.EXAMS = [
           "C"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "conditional_note",
+        "reviewNote": "适用条件提示。人格障碍模式常在青春期或成年早期显现，不宜把青春期理解为所有人的绝对起病时点。",
+        "reviewSources": [
+          "https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/overview-of-personality-disorders"
+        ]
       },
       {
         "number": 183,
@@ -33324,7 +33592,12 @@ window.EXAMS = [
           "D"
         ],
         "type": "multiple",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "conditional_note",
+        "reviewNote": "适用条件提示。此处的问题评估/诊断应理解为执业范围内心理评估，不包括心理咨询师独立诊断精神障碍。",
+        "reviewSources": [
+          "https://wjw.beijing.gov.cn/zwgk_20040/zcwj2022/flfg/202304/t20230407_2992810.html"
+        ]
       },
       {
         "number": 201,
@@ -33360,7 +33633,10 @@ window.EXAMS = [
           "A"
         ],
         "type": "judge",
-        "explanation": ""
+        "explanation": "",
+        "reviewStatus": "pending",
+        "reviewNote": "待核对，暂不判对错、不计分。神经冲动沿神经纤维的传导与跨突触的信息传递不是同一概念；原题把电传导与化学传递混写，需明确范围。",
+        "reviewSources": []
       },
       {
         "number": 204,

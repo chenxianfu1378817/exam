@@ -15,6 +15,7 @@
     localStorage.setItem(storeKey(state.exam.id, state.mode), JSON.stringify({
       index: state.index,
       answers: state.answers,
+      confirmed: state.confirmed,
       startAt: state.startAt,
       submitted: state.submitted,
       duration: state.duration || 0,
@@ -36,6 +37,7 @@
       mode: state.mode,
       index: 0,
       answers: {},
+      confirmed: {},
       startAt: Date.now(),
       submitted: false,
       duration: 0,
@@ -118,6 +120,7 @@
       mode,
       index: old.index || 0,
       answers: old.answers || {},
+      confirmed: old.confirmed || {},
       startAt: old.startAt || Date.now(),
       submitted: old.submitted || false,
       duration: old.duration || 0,
@@ -136,7 +139,8 @@
     const selected = state.answers[q.number] || [];
     const answered = Object.keys(state.answers).length;
     const isPractice = state.mode === "practice";
-    const canReveal = isPractice && selected.length && q.answer.length;
+    const isMultiple = q.type === "multiple";
+    const canReveal = isPractice && selected.length && q.answer.length && (!isMultiple || state.confirmed[q.number]);
     const answeredCorrect = equalAnswer(selected, q.answer);
     app.innerHTML = `
       <div class="topbar">
@@ -151,6 +155,7 @@
           <div class="status"><span>${sectionLabel(q)}</span><span>${q.type === "multiple" ? "可多选" : "选一项"}</span></div>
           <div class="question-title">${q.number}. ${q.stem}</div>
           <div class="options"></div>
+          ${isPractice && isMultiple && q.answer.length ? `<div class="actions"><button class="btn primary" id="confirmAnswer" ${selected.length ? "" : "disabled"}>确认答案</button><span class="sub">选完所有选项后，再确认答案；可再次点击取消勾选。</span></div>` : ""}
           <div class="feedback ${canReveal ? (answeredCorrect ? "ok" : "bad") : "hidden"}">
             ${canReveal ? `${answeredCorrect ? "回答正确" : "回答错误"}。正确答案：${formatCorrectAnswer(q)}${q.explanation ? "。解析：" + q.explanation : "。原文未提供解析。"}` : ""}
           </div>
@@ -178,10 +183,17 @@
       const bad = canReveal && chosen && !q.answer.includes(opt.key);
       const btn = document.createElement("button");
       btn.className = `option ${chosen ? "selected" : ""} ${good ? "correct" : ""} ${bad ? "wrong" : ""}`;
+      btn.setAttribute("aria-pressed", String(chosen));
       btn.innerHTML = `<span class="key">${opt.key}</span><span>${opt.text}</span>`;
       btn.addEventListener("click", () => choose(q, opt.key));
       opts.appendChild(btn);
     });
+    const confirmAnswer = app.querySelector("#confirmAnswer");
+    if (confirmAnswer) confirmAnswer.onclick = () => {
+      state.confirmed[q.number] = true;
+      save();
+      renderQuiz();
+    };
     const sheet = app.querySelector("#sheet");
     state.exam.questions.forEach((item, i) => {
       const btn = document.createElement("button");
@@ -211,6 +223,8 @@
     } else {
       state.answers[q.number] = [key];
     }
+    delete state.confirmed[q.number];
+    if (!state.answers[q.number].length) delete state.answers[q.number];
     save();
     renderQuiz();
   }
